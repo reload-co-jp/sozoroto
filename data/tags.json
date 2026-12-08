@@ -222,5 +222,53 @@
     "description": "鉄道や路面電車の線路跡をたどるコース",
     "createdAt": "2026-10-12T00:00:00Z",
     "updatedAt": "2026-10-12T00:00:00Z"
+  },
+  {
+    "id": 29,
+    "slug": "shokubutsu",
+    "name": "花と緑",
+    "description": "街路樹や並木道、季節の花など道の植物を楽しめるコース",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": 30,
+    "slug": "gairoju",
+    "name": "並木道",
+    "description": "桜やイチョウなど街路樹の並木を歩けるコース",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": 31,
+    "slug": "haru",
+    "name": "春",
+    "description": "桜や春の花が見ごろを迎えるコース",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": 32,
+    "slug": "natsu",
+    "name": "夏",
+    "description": "新緑や木陰、夏の花を楽しめるコース",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": 33,
+    "slug": "aki",
+    "name": "秋",
+    "description": "イチョウの黄葉や紅葉が見ごろを迎えるコース",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": 34,
+    "slug": "fuyu",
+    "name": "冬",
+    "description": "梅や冬ぼたんなど冬の花を楽しめるコース",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z"
   }
 ]

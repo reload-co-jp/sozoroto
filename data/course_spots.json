@@ -2000,5 +2000,181 @@
     "order": 7,
     "title": "ゴール：有楽町駅",
     "description": "数寄屋橋交差点から有楽町駅へ。"
+  },
+  {
+    "id": 244,
+    "courseId": 38,
+    "spotId": 172,
+    "order": 1,
+    "title": "出発：茗荷谷駅",
+    "description": "春日通りを東へ少し歩き、播磨坂の上へ。"
+  },
+  {
+    "id": 245,
+    "courseId": 38,
+    "spotId": 173,
+    "order": 2,
+    "stayMinutes": 25,
+    "description": "坂の上から千川通りまで、中央の緑地帯を歩いて下る。両側の車道沿いの桜と、緑地帯の桜に挟まれて歩ける。"
+  },
+  {
+    "id": 246,
+    "courseId": 38,
+    "spotId": 174,
+    "order": 3,
+    "stayMinutes": 60,
+    "description": "千川通りを渡って植物園へ。桜の林や日本庭園、精子発見のイチョウを見て回る。入園は有料で月曜休園。"
+  },
+  {
+    "id": 247,
+    "courseId": 38,
+    "spotId": 175,
+    "order": 4,
+    "title": "ゴール：白山駅",
+    "description": "植物園の正門を出て坂を上り、白山駅へ。6月なら近くの白山神社のあじさいに寄るのもよい。"
+  },
+  {
+    "id": 248,
+    "courseId": 39,
+    "spotId": 136,
+    "order": 1,
+    "title": "出発：有楽町駅",
+    "description": "国際フォーラム口から丸の内仲通りへ。"
+  },
+  {
+    "id": 249,
+    "courseId": 39,
+    "spotId": 78,
+    "order": 2,
+    "stayMinutes": 15,
+    "description": "石畳の歩道に街路樹が並ぶ通り。木陰を選びながら北へ歩く。"
+  },
+  {
+    "id": 250,
+    "courseId": 39,
+    "spotId": 73,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "東京駅と皇居を結ぶ通り。中央の石畳の両側に植えられたイチョウの並木を歩く。"
+  },
+  {
+    "id": 251,
+    "courseId": 39,
+    "spotId": 176,
+    "order": 4,
+    "stayMinutes": 15,
+    "description": "噴水と芝生の公園。水辺のベンチでひと休みする。"
+  },
+  {
+    "id": 252,
+    "courseId": 39,
+    "spotId": 177,
+    "order": 5,
+    "stayMinutes": 5,
+    "description": "江戸城の正門だった大手門から皇居東御苑へ入る。"
+  },
+  {
+    "id": 253,
+    "courseId": 39,
+    "spotId": 178,
+    "order": 6,
+    "stayMinutes": 25,
+    "description": "池と木立の回遊式庭園。6月ごろは菖蒲田の花菖蒲が見ごろ。汐見坂を上って本丸跡へ向かう。"
+  },
+  {
+    "id": 254,
+    "courseId": 39,
+    "spotId": 179,
+    "order": 7,
+    "title": "ゴール：竹橋駅",
+    "description": "本丸跡の芝生広場を抜け、北桔橋門を出て竹橋駅へ。"
+  },
+  {
+    "id": 255,
+    "courseId": 40,
+    "spotId": 180,
+    "order": 1,
+    "title": "出発：本郷三丁目駅",
+    "description": "本郷通りを北へ。"
+  },
+  {
+    "id": 256,
+    "courseId": 40,
+    "spotId": 181,
+    "order": 2,
+    "stayMinutes": 5,
+    "description": "1827年に建てられた加賀藩上屋敷の御守殿門。門の前から構内へ入る。"
+  },
+  {
+    "id": 257,
+    "courseId": 40,
+    "spotId": 183,
+    "order": 3,
+    "stayMinutes": 20,
+    "description": "正門側から安田講堂へ向かって並木を歩く。黄葉の時期は落ち葉の道になる。"
+  },
+  {
+    "id": 258,
+    "courseId": 40,
+    "spotId": 182,
+    "order": 4,
+    "stayMinutes": 20,
+    "description": "安田講堂の南側から池へ下りる。周囲の木々の紅葉を見ながら池をめぐる。"
+  },
+  {
+    "id": 259,
+    "courseId": 40,
+    "spotId": 66,
+    "order": 5,
+    "title": "ゴール：根津駅",
+    "description": "キャンパスの東側から坂を下り、不忍通りの根津駅へ。"
+  },
+  {
+    "id": 260,
+    "courseId": 41,
+    "spotId": 184,
+    "order": 1,
+    "title": "出発：湯島駅",
+    "description": "3番出口を出て、湯島天満宮の方へ坂を上る。"
+  },
+  {
+    "id": 261,
+    "courseId": 41,
+    "spotId": 185,
+    "order": 2,
+    "stayMinutes": 25,
+    "description": "境内の梅園をめぐる。2月中旬から3月上旬が見ごろで、白梅のほか紅梅も混じる。"
+  },
+  {
+    "id": 262,
+    "courseId": 41,
+    "spotId": 112,
+    "order": 3,
+    "stayMinutes": 15,
+    "description": "男坂を下りて池のほとりへ。冬は枯れた蓮と、池に集まる水鳥を眺める。"
+  },
+  {
+    "id": 263,
+    "courseId": 41,
+    "spotId": 150,
+    "order": 4,
+    "stayMinutes": 10,
+    "description": "池の中の弁天島に建つお堂。参拝して上野の山へ向かう。"
+  },
+  {
+    "id": 264,
+    "courseId": 41,
+    "spotId": 39,
+    "order": 5,
+    "stayMinutes": 30,
+    "description": "参道の脇のぼたん苑では、1月から2月中旬ごろに冬ぼたんが咲く（入苑は有料）。"
+  },
+  {
+    "id": 265,
+    "courseId": 41,
+    "spotId": 21,
+    "order": 6,
+    "title": "ゴール：上野駅",
+    "description": "上野公園を抜けて上野駅公園口へ。"
   }
 ]
