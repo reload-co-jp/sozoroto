@@ -4285,5 +4285,343 @@
       "shiseki"
     ],
     "areaId": 14
+  },
+  {
+    "id": 172,
+    "slug": "myogadani-station",
+    "name": "茗荷谷駅",
+    "description": "東京メトロ丸ノ内線の駅。春日通りに面し、播磨坂や小石川植物園、教育の森公園など文京区の緑の多い一帯への入り口になる。",
+    "address": "東京都文京区小日向4-6-15",
+    "latitude": 35.71719,
+    "longitude": 139.73694,
+    "officialUrl": null,
+    "access": "東京メトロ丸ノ内線",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "shokubutsu"
+    ],
+    "areaId": 2
+  },
+  {
+    "id": 173,
+    "slug": "harimazaka-sakura-namiki",
+    "name": "播磨坂さくら並木",
+    "description": "春日通りから千川通りへ下る坂道の桜並木。戦災復興の区画整理で環状三号線の一部としてつくられた広い道路で、1960年（昭和35年）の舗装の際に約120本の桜が植えられた。中央の緑地帯を歩ける。名は松平播磨守の屋敷があったことに由来する。毎年春に文京さくらまつりが開かれる。",
+    "address": "東京都文京区小石川4・5丁目",
+    "latitude": 35.71597,
+    "longitude": 139.74092,
+    "officialUrl": null,
+    "access": "茗荷谷駅（東京メトロ）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み",
+      "公園"
+    ],
+    "tags": [
+      "shokubutsu",
+      "gairoju",
+      "sakamichi",
+      "haru"
+    ],
+    "areaId": 2
+  },
+  {
+    "id": 174,
+    "slug": "koishikawa-botanical-garden",
+    "name": "小石川植物園",
+    "description": "正式名は東京大学大学院理学系研究科附属植物園。1684年に江戸幕府が設けた小石川御薬園を起源とする、日本でもっとも古い植物園。起伏のある園内に桜や梅、ツツジ、紅葉の木々が植えられ、イチョウの精子が発見されたイチョウの木や、小石川養生所の井戸が残る。入園は有料で、月曜日（祝日の場合は翌日）と年末年始は休園。",
+    "address": "東京都文京区白山3-7-1",
+    "latitude": 35.71735,
+    "longitude": 139.7467,
+    "officialUrl": "https://www.bg.s.u-tokyo.ac.jp/koishikawa/",
+    "access": "茗荷谷駅（東京メトロ）、白山駅（都営地下鉄）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "庭園",
+      "歴史"
+    ],
+    "tags": [
+      "shokubutsu",
+      "shizen",
+      "rekishi",
+      "haru"
+    ],
+    "areaId": 2,
+    "imageUrl": "/images/spots/spot-174.jpg",
+    "imageCredit": {
+      "author": "Nesnad",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koishikawa_Botanical_Gardens_-_hanami_-_march31-2015.jpg"
+    }
+  },
+  {
+    "id": 175,
+    "slug": "hakusan-station",
+    "name": "白山駅",
+    "description": "都営三田線の駅。白山通りに面し、すぐ近くにあじさいで知られる白山神社がある。",
+    "address": "東京都文京区白山5-36-10",
+    "latitude": 35.7215,
+    "longitude": 139.75216,
+    "officialUrl": null,
+    "access": "都営三田線",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 2
+  },
+  {
+    "id": 176,
+    "slug": "wadakura-fountain-park",
+    "name": "和田倉噴水公園",
+    "description": "皇居外苑の和田倉濠に面した公園。上皇ご夫妻（当時の皇太子ご夫妻）のご成婚を記念して1961年に造られ、1993年の天皇陛下のご成婚を機に再整備された。噴水と芝生、木立に囲まれ、夏は水音が涼しい。",
+    "address": "東京都千代田区皇居外苑3-1",
+    "latitude": 35.68323,
+    "longitude": 139.76094,
+    "officialUrl": null,
+    "access": "大手町駅（東京メトロ・都営地下鉄）、東京駅（JR）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "公園"
+    ],
+    "tags": [
+      "park",
+      "shokubutsu",
+      "natsu"
+    ],
+    "areaId": 12,
+    "imageUrl": "/images/spots/spot-176.jpg",
+    "imageCredit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadakura_Fountain_Park.jpg"
+    }
+  },
+  {
+    "id": 177,
+    "slug": "kokyo-higashi-gyoen-otemon",
+    "name": "皇居東御苑 大手門",
+    "description": "江戸城の正門だった大手門。現在は皇居東御苑への出入りに使われ、本丸・二の丸・三の丸の跡が庭園として公開されている。入園は無料・予約不要。月曜日と金曜日（祝日は開園）と年末年始などは休園で、開園時間は季節によって変わる。",
+    "address": "東京都千代田区千代田1-1",
+    "latitude": 35.68609,
+    "longitude": 139.76026,
+    "officialUrl": "https://www.kunaicho.go.jp/event/higashigyoen/higashigyoen.html",
+    "access": "大手町駅（東京メトロ・都営地下鉄）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "歴史",
+      "公園"
+    ],
+    "tags": [
+      "shiseki",
+      "rekishi",
+      "shokubutsu"
+    ],
+    "areaId": 12,
+    "imageUrl": "/images/spots/spot-177.jpg",
+    "imageCredit": {
+      "author": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%8Cte-mon_Watari-yagura,_Edo_Castle.jpg"
+    }
+  },
+  {
+    "id": 178,
+    "slug": "ninomaru-garden",
+    "name": "二の丸庭園",
+    "description": "皇居東御苑の中の回遊式庭園。九代将軍家重の時代の庭絵図面をもとに1968年に復元された。池のほとりの菖蒲田には明治神宮から譲り受けた花菖蒲が植えられ、例年6月ごろに見ごろを迎える。",
+    "address": "東京都千代田区千代田1-1（皇居東御苑内）",
+    "latitude": 35.68747,
+    "longitude": 139.75885,
+    "officialUrl": null,
+    "access": "大手町駅（東京メトロ・都営地下鉄）、竹橋駅（東京メトロ）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "庭園",
+      "歴史"
+    ],
+    "tags": [
+      "teien",
+      "shokubutsu",
+      "natsu"
+    ],
+    "areaId": 12
+  },
+  {
+    "id": 179,
+    "slug": "takebashi-station",
+    "name": "竹橋駅",
+    "description": "東京メトロ東西線の駅。皇居東御苑の北桔橋門や平川門、北の丸公園に近い。",
+    "address": "東京都千代田区一ツ橋1-1",
+    "latitude": 35.69086,
+    "longitude": 139.75686,
+    "officialUrl": null,
+    "access": "東京メトロ東西線",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 12
+  },
+  {
+    "id": 180,
+    "slug": "hongo-sanchome-station",
+    "name": "本郷三丁目駅",
+    "description": "東京メトロ丸ノ内線と都営大江戸線の駅。本郷通りを北へ歩くと東京大学の赤門に着く。",
+    "address": "東京都文京区本郷2-39-1",
+    "latitude": 35.7066,
+    "longitude": 139.75994,
+    "officialUrl": null,
+    "access": "東京メトロ丸ノ内線、都営大江戸線",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 9
+  },
+  {
+    "id": 181,
+    "slug": "todai-akamon",
+    "name": "赤門（東京大学）",
+    "description": "加賀藩前田家の上屋敷の御守殿門。1827年、藩主前田斉泰が将軍徳川家斉の娘・溶姫を迎えるときに建てられた。朱塗りの門で、重要文化財に指定されている。",
+    "address": "東京都文京区本郷7-3-1",
+    "latitude": 35.7106,
+    "longitude": 139.76035,
+    "officialUrl": null,
+    "access": "本郷三丁目駅（東京メトロ・都営地下鉄）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "歴史",
+      "建築"
+    ],
+    "tags": [
+      "rekishi",
+      "kenchiku",
+      "shiseki"
+    ],
+    "areaId": 9,
+    "imageUrl": "/images/spots/spot-181.jpg",
+    "imageCredit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akamon,_University_of_Tokyo_2019.jpg"
+    }
+  },
+  {
+    "id": 182,
+    "slug": "sanshiro-ike",
+    "name": "三四郎池",
+    "description": "東京大学本郷キャンパスの中にある池。正式名は育徳園心字池で、加賀藩上屋敷の庭園「育徳園」の名残。夏目漱石の小説『三四郎』の舞台になったことからこの名で呼ばれる。池を囲む木々が秋に色づく。",
+    "address": "東京都文京区本郷7-3-1（東京大学本郷キャンパス内）",
+    "latitude": 35.71211,
+    "longitude": 139.7621,
+    "officialUrl": null,
+    "access": "本郷三丁目駅（東京メトロ・都営地下鉄）、東大前駅（東京メトロ）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "庭園",
+      "歴史"
+    ],
+    "tags": [
+      "teien",
+      "shokubutsu",
+      "rekishi",
+      "aki"
+    ],
+    "areaId": 9
+  },
+  {
+    "id": 183,
+    "slug": "todai-icho-namiki",
+    "name": "東京大学の銀杏並木",
+    "description": "東京大学本郷キャンパスの正門から安田講堂へまっすぐ延びる銀杏並木。正面に安田講堂の時計塔を望み、例年11月下旬から12月上旬にかけて黄葉が見ごろになる。",
+    "address": "東京都文京区本郷7-3-1（東京大学本郷キャンパス内）",
+    "latitude": 35.71304,
+    "longitude": 139.76019,
+    "officialUrl": null,
+    "access": "本郷三丁目駅（東京メトロ・都営地下鉄）、東大前駅（東京メトロ）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み",
+      "建築"
+    ],
+    "tags": [
+      "shokubutsu",
+      "gairoju",
+      "kenchiku",
+      "aki"
+    ],
+    "areaId": 9,
+    "imageUrl": "/images/spots/spot-183.jpg",
+    "imageCredit": {
+      "author": "Tokyo538",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_trees_on_Hongo_Campus,_University_of_Tokyo.jpg"
+    }
+  },
+  {
+    "id": 184,
+    "slug": "yushima-station",
+    "name": "湯島駅",
+    "description": "東京メトロ千代田線の駅。湯島天満宮へは3番出口から歩いてすぐ。",
+    "address": "東京都文京区湯島3-46-6",
+    "latitude": 35.70795,
+    "longitude": 139.77006,
+    "officialUrl": null,
+    "access": "東京メトロ千代田線",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 3
+  },
+  {
+    "id": 185,
+    "slug": "yushima-tenmangu",
+    "name": "湯島天満宮",
+    "description": "学問の神様・菅原道真を祀る神社で、湯島天神として親しまれる。境内の梅園には約300本の梅があり、その8割ほどが白加賀などの白梅。例年2月中旬から3月上旬に見ごろを迎え、梅まつりが開かれる。",
+    "address": "東京都文京区湯島3-30-1",
+    "latitude": 35.70769,
+    "longitude": 139.76805,
+    "officialUrl": "https://www.yushimatenjin.or.jp/",
+    "access": "湯島駅（東京メトロ）、上野広小路駅（東京メトロ）",
+    "createdAt": "2026-12-08T00:00:00Z",
+    "updatedAt": "2026-12-08T00:00:00Z",
+    "categories": [
+      "神社"
+    ],
+    "tags": [
+      "jinja",
+      "shokubutsu",
+      "rekishi",
+      "fuyu"
+    ],
+    "areaId": 3,
+    "imageUrl": "/images/spots/spot-185.jpg",
+    "imageCredit": {
+      "author": "Manish Prabhune",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushima_Tenjin_Shrine,_Tokyo.jpg"
+    }
   }
 ]
