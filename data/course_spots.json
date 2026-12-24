@@ -2176,5 +2176,261 @@
     "order": 6,
     "title": "ゴール：上野駅",
     "description": "上野公園を抜けて上野駅公園口へ。"
+  },
+  {
+    "id": 266,
+    "courseId": 42,
+    "spotId": 186,
+    "order": 1,
+    "title": "出発：新宿駅 西口",
+    "description": "地上へ出て新宿エルタワーの方へ歩く。"
+  },
+  {
+    "id": 267,
+    "courseId": 42,
+    "spotId": 187,
+    "order": 2,
+    "stayMinutes": 5,
+    "description": "新宿エルタワーの裏手に立つ碑を探す。ここが浄水場の正門で、西へ向かって敷地が広がっていた。"
+  },
+  {
+    "id": 268,
+    "courseId": 42,
+    "spotId": 188,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "三角広場付近に置かれた蝶型弁を見る。人の背丈と比べると、街へ送られた水の量が想像できる。"
+  },
+  {
+    "id": 269,
+    "courseId": 42,
+    "spotId": 189,
+    "order": 4,
+    "stayMinutes": 15,
+    "description": "道路の立体交差を上と下の両方から眺めながら都庁へ。低い側の地面が、池の底の高さにあたるとされる。"
+  },
+  {
+    "id": 270,
+    "courseId": 42,
+    "spotId": 190,
+    "order": 5,
+    "stayMinutes": 15,
+    "description": "公園の南側にある築山に上り、浄水場時代から残る六角堂へ。かつてはここから池を見渡せた。"
+  },
+  {
+    "id": 271,
+    "courseId": 42,
+    "spotId": 191,
+    "order": 6,
+    "stayMinutes": 10,
+    "description": "公園の北西に隣り合う神社へ。江戸時代に池と滝の名所だった十二社の歴史に触れる。"
+  },
+  {
+    "id": 272,
+    "courseId": 42,
+    "spotId": 192,
+    "order": 7,
+    "title": "ゴール：都庁前駅",
+    "description": "公園を抜けて都庁の方へ戻り、都庁前駅へ。"
+  },
+  {
+    "id": 273,
+    "courseId": 43,
+    "spotId": 134,
+    "order": 1,
+    "title": "出発：新橋駅",
+    "description": "銀座口側から汐留方面へ歩く。いまの新橋駅は、もとは烏森駅といった二代目。"
+  },
+  {
+    "id": 274,
+    "courseId": 43,
+    "spotId": 193,
+    "order": 2,
+    "stayMinutes": 20,
+    "description": "再現された駅舎と展示室を見学。裏手に回って、鉄道の起点を示す0哩標識とレールも見る。"
+  },
+  {
+    "id": 275,
+    "courseId": 43,
+    "spotId": 194,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "貨物駅の跡に建つ超高層ビル街を通り抜ける。扇形に広がっていた線路の広さを思い浮かべて歩きたい。"
+  },
+  {
+    "id": 276,
+    "courseId": 43,
+    "spotId": 195,
+    "order": 4,
+    "stayMinutes": 5,
+    "description": "将軍家の別邸だった庭園の入口。時間があれば園内の潮入の池まで足をのばせる。"
+  },
+  {
+    "id": 277,
+    "courseId": 43,
+    "spotId": 196,
+    "order": 5,
+    "stayMinutes": 5,
+    "description": "汐留と築地市場を結んだ貨物線の踏切跡。警報機の前を通る道の向きが、線路の方向を伝えている。"
+  },
+  {
+    "id": 278,
+    "courseId": 43,
+    "spotId": 197,
+    "order": 6,
+    "stayMinutes": 5,
+    "description": "国立がん研究センターの敷地に並ぶ二つの石碑を見る。市場ができる前、ここは海軍の土地だった。"
+  },
+  {
+    "id": 279,
+    "courseId": 43,
+    "spotId": 198,
+    "order": 7,
+    "stayMinutes": 5,
+    "description": "築地市場駅の出入口付近から、約23ヘクタールの跡地を外から眺める。区域の中には入れない。"
+  },
+  {
+    "id": 280,
+    "courseId": 43,
+    "spotId": 199,
+    "order": 8,
+    "stayMinutes": 10,
+    "description": "市場の人々に信仰されてきた厄除けの神社に参拝。大きな獅子頭も見どころ。"
+  },
+  {
+    "id": 281,
+    "courseId": 43,
+    "spotId": 99,
+    "order": 9,
+    "stayMinutes": 20,
+    "description": "市場の移転後も営業を続ける場外の商店街で食べ歩き。"
+  },
+  {
+    "id": 282,
+    "courseId": 43,
+    "spotId": 200,
+    "order": 10,
+    "title": "ゴール：築地駅",
+    "description": "築地本願寺の前を通って築地駅へ。"
+  },
+  {
+    "id": 283,
+    "courseId": 44,
+    "spotId": 201,
+    "order": 1,
+    "title": "出発：恵比寿駅",
+    "description": "東口からガーデンプレイスへ。動く歩道のある恵比寿スカイウォークを使えば約5分で着く。"
+  },
+  {
+    "id": 284,
+    "courseId": 44,
+    "spotId": 202,
+    "order": 2,
+    "stayMinutes": 25,
+    "description": "ビール工場の跡地を歩く。サッポロビール本社脇の恵比寿神社と、YEBISU BREWERY TOKYOの展示も見ておきたい。"
+  },
+  {
+    "id": 285,
+    "courseId": 44,
+    "spotId": 203,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "恵比寿駅の方へ戻り、渋谷川沿いへ。線路の曲線に沿った渋谷ブリッジから、足元の柱番号を順に追って歩く。"
+  },
+  {
+    "id": 286,
+    "courseId": 44,
+    "spotId": 204,
+    "order": 4,
+    "stayMinutes": 15,
+    "description": "2階の通路で床に埋まったレールを見る。国道をまたぐ通路には、旧駅の屋根の形が再現されている。"
+  },
+  {
+    "id": 287,
+    "courseId": 44,
+    "spotId": 205,
+    "order": 5,
+    "stayMinutes": 5,
+    "description": "明治通りからキャットストリートへ入る場所。植え込みの中に1本だけ残る親柱を探す。"
+  },
+  {
+    "id": 288,
+    "courseId": 44,
+    "spotId": 206,
+    "order": 6,
+    "stayMinutes": 15,
+    "description": "川の流れのままに曲がる道を表参道まで歩く。横道をのぞくと、この通りが谷の底にあることがわかる。"
+  },
+  {
+    "id": 289,
+    "courseId": 44,
+    "spotId": 207,
+    "order": 7,
+    "stayMinutes": 25,
+    "description": "表参道を上って代々木公園へ。選手村の住宅の姿を受け継ぐオリンピック記念宿舎のカフェで休憩できる。"
+  },
+  {
+    "id": 290,
+    "courseId": 44,
+    "spotId": 208,
+    "order": 8,
+    "title": "ゴール：原宿駅",
+    "description": "五輪橋の方へ戻り、線路沿いに原宿駅へ。"
+  },
+  {
+    "id": 291,
+    "courseId": 45,
+    "spotId": 209,
+    "order": 1,
+    "title": "出発：錦糸町駅",
+    "description": "北口から錦糸公園へ向かう。"
+  },
+  {
+    "id": 292,
+    "courseId": 45,
+    "spotId": 210,
+    "order": 2,
+    "stayMinutes": 10,
+    "description": "公園の中央から北を眺める。かつてはこの方向に、精工舎の時計塔が立っていた。"
+  },
+  {
+    "id": 293,
+    "courseId": 45,
+    "spotId": 211,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "時計工場があった街区の外周を歩いて、工場の広さを確かめる。"
+  },
+  {
+    "id": 294,
+    "courseId": 45,
+    "spotId": 212,
+    "order": 4,
+    "stayMinutes": 20,
+    "description": "法恩寺橋のたもとから公園へ下り、橋をくぐりながら川筋の跡を北へ歩く。"
+  },
+  {
+    "id": 295,
+    "courseId": 45,
+    "spotId": 213,
+    "order": 5,
+    "stayMinutes": 20,
+    "description": "貨物ヤードの跡に建つ街へ。北十間川の水辺から見上げると、川と貨物駅の近さがわかる。"
+  },
+  {
+    "id": 296,
+    "courseId": 45,
+    "spotId": 214,
+    "order": 6,
+    "stayMinutes": 5,
+    "description": "この場所の駅が「浅草駅」だった時代を伝える石碑を探す。"
+  },
+  {
+    "id": 297,
+    "courseId": 45,
+    "spotId": 215,
+    "order": 7,
+    "title": "ゴール：押上駅",
+    "description": "公園からすぐの押上駅へ。"
   }
 ]

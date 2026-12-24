@@ -53,6 +53,9 @@ const STATION_SLUGS: Record<string, string> = {
   水道橋: "suidobashi",
   本郷三丁目: "hongo-sanchome",
   新橋: "shimbashi",
+  築地市場: "tsukijishijo",
+  東銀座: "higashi-ginza",
+  とうきょうスカイツリー: "tokyo-skytree",
 }
 
 // 乗換で実質同じ駅として扱うもの（同じ内容のページが複数できるのを防ぐ）

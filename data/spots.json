@@ -4623,5 +4623,662 @@
       "license": "CC BY 4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushima_Tenjin_Shrine,_Tokyo.jpg"
     }
+  },
+  {
+    "id": 186,
+    "slug": "shinjuku-station-west",
+    "name": "新宿駅 西口",
+    "description": "新宿駅の西側の玄関口。1885年に駅が開業したころ、駅の西側は市街地の外だった。地下広場から西新宿の超高層ビル街へ通路が続く。",
+    "address": "東京都新宿区西新宿1丁目",
+    "latitude": 35.69137,
+    "longitude": 139.6975,
+    "access": "新宿駅（JR・小田急・京王・東京メトロ・都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [],
+    "tags": [],
+    "areaId": 17
+  },
+  {
+    "id": 187,
+    "slug": "yodobashi-josuijo-monument",
+    "name": "淀橋浄水場趾の碑",
+    "description": "新宿エルタワーの裏手に立つ、淀橋浄水場の正門跡を示す碑。浄水場は1898年12月に神田・日本橋方面へ給水を始め、1965年3月に閉鎖された。約34万平方メートルの敷地に沈殿池やろ過池が並んでいた。写真は1960年頃の新宿で、手前に見える四角い水面が浄水場の池。",
+    "address": "東京都新宿区西新宿1丁目",
+    "latitude": 35.6925,
+    "longitude": 139.6968,
+    "access": "新宿駅（JR・小田急・京王・東京メトロ・都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史"
+    ],
+    "tags": [
+      "rekishi",
+      "shiseki",
+      "atochi"
+    ],
+    "areaId": 17,
+    "imageUrl": "/images/spots/spot-187.jpg",
+    "imageCredit": {
+      "author": "撮影者不詳",
+      "license": "パブリックドメイン",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Shinjuku_circa_1960.jpg"
+    }
+  },
+  {
+    "id": 188,
+    "slug": "shinjuku-sumitomo-building-valve",
+    "name": "新宿住友ビル 三角広場",
+    "description": "1974年に竣工した三角形の超高層ビル。足元の三角広場付近に、淀橋浄水場で使われた1937年製の蝶型弁が置かれている。直径1mの水道管に取り付けられていた大きなバルブだ。",
+    "address": "東京都新宿区西新宿2-6-1",
+    "latitude": 35.6917,
+    "longitude": 139.6926,
+    "access": "都庁前駅（都営）、西新宿駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "建築",
+      "歴史"
+    ],
+    "tags": [
+      "kenchiku",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 17
+  },
+  {
+    "id": 189,
+    "slug": "tokyo-metropolitan-government",
+    "name": "東京都庁舎",
+    "description": "丹下健三の設計による都庁舎。1991年に有楽町から移ってきた。建っている場所は淀橋浄水場の跡地で、周囲の道路が上下二層に交差するのは、池の底と地面の高低差を生かしたためと説明されている。",
+    "address": "東京都新宿区西新宿2-8-1",
+    "latitude": 35.68974,
+    "longitude": 139.693,
+    "access": "都庁前駅（都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "建築"
+    ],
+    "tags": [
+      "kenchiku",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 17
+  },
+  {
+    "id": 190,
+    "slug": "shinjuku-chuo-park-rokkakudo",
+    "name": "新宿中央公園 富士見台と六角堂",
+    "description": "新宿中央公園の南側にある小高い築山。淀橋浄水場の沈殿池を増設したときに掘り出した土で築かれ、上に立つ六角形のあずまやは浄水場時代から残る建物。職員の憩いの場で、眼下に浄水場の池を見渡せた。",
+    "address": "東京都新宿区西新宿2-11",
+    "latitude": 35.688887,
+    "longitude": 139.690204,
+    "officialUrl": "https://shinjukuchuo-park.jp/",
+    "access": "都庁前駅（都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "公園",
+      "歴史"
+    ],
+    "tags": [
+      "park",
+      "rekishi",
+      "shiseki",
+      "atochi"
+    ],
+    "areaId": 17
+  },
+  {
+    "id": 191,
+    "slug": "juniso-kumano-shrine",
+    "name": "十二社熊野神社",
+    "description": "新宿中央公園に隣り合う神社。室町時代の応永年間に、中野を開いた鈴木九郎が故郷の紀州熊野から十二所権現を勧請したのが始まりと伝わる。江戸時代には池と滝のある景勝地として知られ、歌川広重も「名所江戸百景」に描いた。",
+    "address": "東京都新宿区西新宿2-11-2",
+    "latitude": 35.690246,
+    "longitude": 139.68834,
+    "access": "都庁前駅（都営）、西新宿五丁目駅（都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "神社",
+      "歴史"
+    ],
+    "tags": [
+      "jinja",
+      "rekishi"
+    ],
+    "areaId": 17
+  },
+  {
+    "id": 192,
+    "slug": "tochomae-station",
+    "name": "都庁前駅",
+    "description": "都営大江戸線の駅。東京都庁舎のすぐ前にあり、西新宿の超高層ビル街と新宿中央公園の最寄り駅。",
+    "address": "東京都新宿区西新宿2-8-1",
+    "latitude": 35.690607,
+    "longitude": 139.692814,
+    "access": "都庁前駅（都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [],
+    "tags": [],
+    "areaId": 17
+  },
+  {
+    "id": 193,
+    "slug": "old-shimbashi-station",
+    "name": "旧新橋停車場",
+    "description": "1872年に日本で最初の鉄道の始発駅として開業した、初代新橋駅の駅舎を再現した建物。発掘された駅舎の基礎の上に建ち、2003年に開館した。無料の鉄道歴史展示室があり、裏手には鉄道の起点を示す0哩標識とレールがある。",
+    "address": "東京都港区東新橋1-5-3",
+    "latitude": 35.665634,
+    "longitude": 139.761398,
+    "access": "新橋駅（JR・東京メトロ・都営・ゆりかもめ）、汐留駅（都営・ゆりかもめ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史",
+      "建築",
+      "博物館"
+    ],
+    "tags": [
+      "rekishi",
+      "kenchiku",
+      "shiseki",
+      "museum",
+      "atochi"
+    ],
+    "areaId": 14,
+    "imageUrl": "/images/spots/spot-193.jpg",
+    "imageCredit": {
+      "author": "Dddeco",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyu-shinbashi.JPG"
+    }
+  },
+  {
+    "id": 194,
+    "slug": "shiodome-sio-site",
+    "name": "汐留シオサイト",
+    "description": "汐留貨物駅の跡地に2002年以降つくられた超高層ビル街。江戸時代は大名屋敷、明治には鉄道の始発駅、1914年からは貨物専用の駅だった。貨物駅は1986年に廃止され、跡地の発掘で駅と大名屋敷の遺構が見つかっている。",
+    "address": "東京都港区東新橋1丁目",
+    "latitude": 35.6645,
+    "longitude": 139.7618,
+    "access": "汐留駅（都営・ゆりかもめ）、新橋駅（JR・東京メトロ・都営・ゆりかもめ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "kenchiku",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 14
+  },
+  {
+    "id": 195,
+    "slug": "hamarikyu-otemon",
+    "name": "浜離宮恩賜庭園 大手門",
+    "description": "徳川将軍家の別邸「浜御殿」だった庭園の入口。承応3年（1654年）に松平綱重が海を埋め立てて屋敷を構えたのが始まりで、海水を引き入れた潮入の池と二つの鴨場が残る。1946年に都立庭園として公開された。",
+    "address": "東京都中央区浜離宮庭園1-1",
+    "latitude": 35.662563,
+    "longitude": 139.763372,
+    "officialUrl": "https://www.tokyo-park.or.jp/park/hama-rikyu/",
+    "access": "汐留駅（都営・ゆりかもめ）、築地市場駅（都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "庭園",
+      "歴史"
+    ],
+    "tags": [
+      "teien",
+      "rekishi",
+      "shiseki",
+      "shizen"
+    ],
+    "areaId": 14
+  },
+  {
+    "id": 196,
+    "slug": "hamarikyu-mae-fumikiri",
+    "name": "浜離宮前踏切の警報機",
+    "description": "汐留駅と築地市場を結んだ貨物線の踏切に立っていた警報機。線路は「東京市場線」と呼ばれ、市場への魚や青果を積んだ貨物列車が通った。1986年度に線路が廃止されたあとも、市場関係者らの働きかけで残された。",
+    "address": "東京都中央区銀座8丁目",
+    "latitude": 35.664641,
+    "longitude": 139.763636,
+    "access": "築地市場駅（都営）、汐留駅（都営・ゆりかもめ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史"
+    ],
+    "tags": [
+      "haisen",
+      "rekishi",
+      "shiseki",
+      "atochi"
+    ],
+    "areaId": 14
+  },
+  {
+    "id": 197,
+    "slug": "kaigun-heigakuryo-ato",
+    "name": "海軍兵学寮趾・海軍軍医学校跡の碑",
+    "description": "国立がん研究センターの敷地に並んで立つ、築地が海軍の街だった時代を伝える二つの石碑。明治2年（1869年）に海軍操練所がこの地に置かれ、翌年に海軍兵学寮と改称、のちに海軍兵学校となって1888年に広島県の江田島へ移った。",
+    "address": "東京都中央区築地5-1-1",
+    "latitude": 35.666606,
+    "longitude": 139.767732,
+    "access": "築地市場駅（都営）、東銀座駅（東京メトロ・都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史"
+    ],
+    "tags": [
+      "rekishi",
+      "shiseki",
+      "atochi"
+    ],
+    "areaId": 14
+  },
+  {
+    "id": 198,
+    "slug": "tsukiji-market-ato",
+    "name": "築地市場跡",
+    "description": "1935年から2018年10月まで中央卸売市場があった約23ヘクタールの土地。弧を描く売場の外周に貨物線が敷かれていた。それ以前は海軍の用地で、江戸時代には松平定信の庭園「浴恩園」があった。現在は再開発が進む区域で、中には入れない。",
+    "address": "東京都中央区築地5丁目",
+    "latitude": 35.664189,
+    "longitude": 139.76749,
+    "access": "築地市場駅（都営）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史",
+      "市場"
+    ],
+    "tags": [
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 14
+  },
+  {
+    "id": 199,
+    "slug": "namiyoke-shrine",
+    "name": "波除神社",
+    "description": "築地の埋め立て工事が荒波で難航していたとき、海面に漂う御神体を祀ると波が収まったと伝わる神社。万治2年（1659年）の創建で、厄除けの神として築地市場の人々にも信仰されてきた。境内に大きな獅子頭がある。",
+    "address": "東京都中央区築地6-20-37",
+    "latitude": 35.663508,
+    "longitude": 139.771588,
+    "access": "築地市場駅（都営）、築地駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "神社",
+      "歴史"
+    ],
+    "tags": [
+      "jinja",
+      "rekishi"
+    ],
+    "areaId": 14
+  },
+  {
+    "id": 200,
+    "slug": "tsukiji-station",
+    "name": "築地駅",
+    "description": "東京メトロ日比谷線の駅。築地本願寺の目の前にあり、築地場外市場へも歩いて数分。",
+    "address": "東京都中央区築地3丁目",
+    "latitude": 35.667866,
+    "longitude": 139.772414,
+    "access": "築地駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [],
+    "tags": [],
+    "areaId": 14
+  },
+  {
+    "id": 201,
+    "slug": "ebisu-station",
+    "name": "恵比寿駅",
+    "description": "1901年にヱビスビールを積み出す貨物専用の駅として始まり、1906年に旅客も扱うようになった駅。商品名が駅名になり、のちに町の名前にもなった。",
+    "address": "東京都渋谷区恵比寿南1丁目",
+    "latitude": 35.6468,
+    "longitude": 139.7107,
+    "access": "恵比寿駅（JR・東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史"
+    ],
+    "tags": [
+      "rekishi"
+    ],
+    "areaId": 18
+  },
+  {
+    "id": 202,
+    "slug": "yebisu-garden-place",
+    "name": "恵比寿ガーデンプレイス",
+    "description": "1889年に完成したヱビスビール醸造場の跡地に、1994年に開業した複合施設。工場は1988年に千葉県船橋市へ移ったが、2024年に開業したYEBISU BREWERY TOKYOでビールの醸造が再び始まった。サッポロビール本社の脇には、醸造会社が建てた恵比寿神社がある。",
+    "address": "東京都渋谷区恵比寿4-20",
+    "latitude": 35.6427,
+    "longitude": 139.7142,
+    "officialUrl": "https://gardenplace.jp/",
+    "access": "恵比寿駅（JR・東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史",
+      "建築"
+    ],
+    "tags": [
+      "rekishi",
+      "kenchiku",
+      "atochi"
+    ],
+    "areaId": 18,
+    "imageUrl": "/images/spots/spot-202.jpg",
+    "imageCredit": {
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebisu_Garden_Place_Square_2015.jpg"
+    }
+  },
+  {
+    "id": 203,
+    "slug": "shibuya-river-street",
+    "name": "渋谷ブリッジと渋谷リバーストリート",
+    "description": "地下に移った東急東横線の高架線路跡につくられた施設と遊歩道。渋谷ブリッジは線路の曲線に沿って建てられ、ここから渋谷駅の方へ渋谷川沿いの約600mの道が続く。足元には高架橋の柱の番号が残されている。",
+    "address": "東京都渋谷区東1丁目・渋谷3丁目",
+    "latitude": 35.6537,
+    "longitude": 139.707,
+    "access": "渋谷駅（JR・東急・東京メトロ・京王）、代官山駅（東急）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "川・水辺",
+      "街並み"
+    ],
+    "tags": [
+      "haisen",
+      "kawazoi",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 18
+  },
+  {
+    "id": 204,
+    "slug": "shibuya-stream",
+    "name": "渋谷ストリーム",
+    "description": "東急東横線の地上渋谷駅と線路の跡地に、2018年9月に開業した複合施設。電車は2013年3月に地下へ移った。2階の通路の床にはレールが埋め込まれ、国道246号をまたぐ通路には旧駅のかまぼこ形の屋根の意匠が再現されている。",
+    "address": "東京都渋谷区渋谷3-21-3",
+    "latitude": 35.6573,
+    "longitude": 139.70325,
+    "officialUrl": "https://shibuyastream.jp/",
+    "access": "渋谷駅（JR・東急・東京メトロ・京王）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "建築",
+      "川・水辺"
+    ],
+    "tags": [
+      "haisen",
+      "kawazoi",
+      "kenchiku",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 18,
+    "imageUrl": "/images/spots/spot-204.jpg",
+    "imageCredit": {
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_Stream_Inari_Bridge_Square_201912.jpg"
+    }
+  },
+  {
+    "id": 205,
+    "slug": "miyashita-bridge-ato",
+    "name": "宮下橋の親柱",
+    "description": "キャットストリートの明治通り側の入口に、1本だけ残る橋の親柱。渋谷川に架かっていた橋で、1960年代に川が暗渠になったあとも植え込みの中に残された。",
+    "address": "東京都渋谷区神宮前6丁目",
+    "latitude": 35.662889,
+    "longitude": 139.702414,
+    "access": "渋谷駅（JR・東急・東京メトロ・京王）、明治神宮前駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "歴史",
+      "橋"
+    ],
+    "tags": [
+      "ankyo",
+      "rekishi",
+      "hashi",
+      "atochi"
+    ],
+    "areaId": 18
+  },
+  {
+    "id": 206,
+    "slug": "cat-street-onden-bridge",
+    "name": "キャットストリートと穏田橋の親柱",
+    "description": "渋谷から表参道へゆるく曲がりながら続く通り。渋谷川（穏田川）に蓋をしてできた道で、曲がり方は川の流れの名残。表参道のそばに穏田橋の親柱が残る。葛飾北斎が「穏田の水車」に描いたのもこの川だ。",
+    "address": "東京都渋谷区神宮前5・6丁目",
+    "latitude": 35.666551,
+    "longitude": 139.706031,
+    "access": "明治神宮前駅（東京メトロ）、表参道駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "ankyo",
+      "rekishi",
+      "zakka",
+      "atochi"
+    ],
+    "areaId": 18
+  },
+  {
+    "id": 207,
+    "slug": "yoyogi-park",
+    "name": "代々木公園",
+    "description": "1967年に開園した約54ヘクタールの都立公園。陸軍の代々木練兵場、米軍住宅地区「ワシントンハイツ」、1964年の東京オリンピック選手村と姿を変えてきた。選手の宿舎だった住宅の外観を受け継いで再建された「オリンピック記念宿舎」がカフェになっている。",
+    "address": "東京都渋谷区代々木神園町2-1",
+    "latitude": 35.6695,
+    "longitude": 139.6975,
+    "access": "原宿駅（JR）、明治神宮前駅（東京メトロ）、代々木公園駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "公園",
+      "歴史"
+    ],
+    "tags": [
+      "park",
+      "shizen",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 18
+  },
+  {
+    "id": 208,
+    "slug": "harajuku-station",
+    "name": "原宿駅",
+    "description": "JR山手線の駅。明治神宮と代々木公園の最寄り駅で、表参道や竹下通りの入口にあたる。",
+    "address": "東京都渋谷区神宮前1丁目",
+    "latitude": 35.670502,
+    "longitude": 139.702414,
+    "access": "原宿駅（JR）、明治神宮前駅（東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [],
+    "tags": [],
+    "areaId": 18
+  },
+  {
+    "id": 209,
+    "slug": "kinshicho-station",
+    "name": "錦糸町駅",
+    "description": "JR総武線と東京メトロ半蔵門線が乗り入れる駅。北口は錦糸公園とオリナス錦糸町、大横川親水公園への入口になる。",
+    "address": "東京都墨田区江東橋3丁目",
+    "latitude": 35.6972,
+    "longitude": 139.8141,
+    "access": "錦糸町駅（JR・東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [],
+    "tags": [],
+    "areaId": 19
+  },
+  {
+    "id": 210,
+    "slug": "kinshi-park",
+    "name": "錦糸公園",
+    "description": "錦糸町駅の北側にある区立公園。関東大震災後の復興事業でつくられた。すぐ北には精工舎の時計工場があり、1930年にできた事務所棟の時計塔が街の目印になっていた。",
+    "address": "東京都墨田区錦糸4-15-1",
+    "latitude": 35.698021,
+    "longitude": 139.815079,
+    "access": "錦糸町駅（JR・東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "公園",
+      "歴史"
+    ],
+    "tags": [
+      "park",
+      "rekishi"
+    ],
+    "areaId": 19
+  },
+  {
+    "id": 211,
+    "slug": "olinas-kinshicho",
+    "name": "オリナス錦糸町",
+    "description": "服部時計店の工場「精工舎」の跡地に、2006年に開業した複合施設。精工舎は1893年に石原町からこの地へ移り、部品から完成品まで一貫して時計をつくった。関東大震災で全焼したあとに再建され、1997年に閉鎖されるまで約100年続いた。",
+    "address": "東京都墨田区太平4-1-2",
+    "latitude": 35.7002,
+    "longitude": 139.8149,
+    "officialUrl": "https://www.olinas.jp/",
+    "access": "錦糸町駅（JR・東京メトロ）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 19,
+    "imageUrl": "/images/spots/spot-211.jpg",
+    "imageCredit": {
+      "author": "Souka Kinmei",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%83%AA%E3%83%8A%E3%82%B9%E8%BF%91%E5%BD%B1.jpg"
+    }
+  },
+  {
+    "id": 212,
+    "slug": "oyokogawa-shinsui-park",
+    "name": "大横川親水公園",
+    "description": "江戸時代に掘られた運河・大横川の北側を埋め立て、1993年に開園した長さ約1.8kmの公園。釣り場や水遊びの場が南北に並ぶ。法恩寺橋や紅葉橋など川だったころの橋が残り、その下をくぐって歩ける。",
+    "address": "東京都墨田区吾妻橋3丁目・業平1丁目ほか",
+    "latitude": 35.700834,
+    "longitude": 139.808415,
+    "access": "錦糸町駅（JR・東京メトロ）、とうきょうスカイツリー駅（東武）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "公園",
+      "橋"
+    ],
+    "tags": [
+      "park",
+      "ankyo",
+      "hashi",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 19
+  },
+  {
+    "id": 213,
+    "slug": "tokyo-skytree-town",
+    "name": "東京スカイツリータウン",
+    "description": "東武鉄道の業平橋駅にあった貨物ヤードの跡地に、2012年5月に開業した街。貨物駅には隣の北十間川から長い船渠が引き込まれ、列車で着いた砂利や石材を艀に積み替えていた。最寄りの駅は1910年から1931年まで「浅草駅」を名乗った。",
+    "address": "東京都墨田区押上1-1-2",
+    "latitude": 35.7097,
+    "longitude": 139.8099,
+    "officialUrl": "https://www.tokyo-skytreetown.jp/",
+    "access": "とうきょうスカイツリー駅（東武）、押上駅（東京メトロ・都営・京成・東武）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "建築",
+      "歴史"
+    ],
+    "tags": [
+      "kenchiku",
+      "rekishi",
+      "atochi"
+    ],
+    "areaId": 19
+  },
+  {
+    "id": 214,
+    "slug": "oshinari-park",
+    "name": "おしなり公園",
+    "description": "東京スカイツリーの足元、北十間川のそばの公園。この場所の駅が「浅草駅」だった時代を伝える石碑がある。",
+    "address": "東京都墨田区押上1丁目",
+    "latitude": 35.70969,
+    "longitude": 139.81201,
+    "access": "押上駅（東京メトロ・都営・京成・東武）、とうきょうスカイツリー駅（東武）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [
+      "公園",
+      "川・水辺"
+    ],
+    "tags": [
+      "park",
+      "kawazoi",
+      "rekishi"
+    ],
+    "areaId": 19
+  },
+  {
+    "id": 215,
+    "slug": "oshiage-station",
+    "name": "押上駅",
+    "description": "東京メトロ半蔵門線・都営浅草線・京成押上線・東武スカイツリーラインが乗り入れる駅。東京スカイツリータウンに直結する。",
+    "address": "東京都墨田区押上1丁目",
+    "latitude": 35.709936,
+    "longitude": 139.813338,
+    "access": "押上駅（東京メトロ・都営・京成・東武）",
+    "createdAt": "2026-12-24T00:00:00Z",
+    "updatedAt": "2026-12-24T00:00:00Z",
+    "categories": [],
+    "tags": [],
+    "areaId": 19
   }
 ]
