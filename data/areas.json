@@ -280,5 +280,41 @@
     "longitude": 139.8125,
     "createdAt": "2026-12-24T00:00:00Z",
     "updatedAt": "2026-12-24T00:00:00Z"
+  },
+  {
+    "id": 20,
+    "slug": "yotsuya-aoyama",
+    "name": ["四谷", "信濃町", "六本木"],
+    "description": "寺町の坂道が残る四谷から、神宮外苑のいちょう並木を経て六本木の美術館へ続くエリア。台地と谷が入り組み、石段や歩道橋から街を見渡せる場所が多い。",
+    "prefecture": "東京都",
+    "city": "新宿区・港区",
+    "latitude": 35.6765,
+    "longitude": 139.7215,
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": 21,
+    "slug": "seiseki-sakuragaoka",
+    "name": ["聖蹟桜ヶ丘"],
+    "description": "多摩川の南にある京王線の駅前の街と、いろは坂を上った丘の上の住宅地からなるエリア。坂の途中から街並みを見下ろせる。",
+    "prefecture": "東京都",
+    "city": "多摩市",
+    "latitude": 35.6455,
+    "longitude": 139.4455,
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z"
+  },
+  {
+    "id": 22,
+    "slug": "kameari-shibamata",
+    "name": ["亀有", "柴又"],
+    "description": "『こちら葛飾区亀有公園前派出所』の亀有と、『男はつらいよ』の柴又。駅前の像や商店街に作品の姿が残り、柴又帝釈天の先には江戸川の土手が広がる。",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "latitude": 35.7615,
+    "longitude": 139.865,
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z"
   }
 ]
