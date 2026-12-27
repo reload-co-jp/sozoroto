@@ -2432,5 +2432,247 @@
     "order": 7,
     "title": "ゴール：押上駅",
     "description": "公園からすぐの押上駅へ。"
+  },
+  {
+    "id": 298,
+    "courseId": 46,
+    "spotId": 216,
+    "order": 1,
+    "title": "出発：四ツ谷駅",
+    "description": "赤坂口が、瀧と奥寺先輩の待ち合わせ場所として描かれた改札。周りのビルの並びを見比べてから歩き出す。"
+  },
+  {
+    "id": 299,
+    "courseId": 46,
+    "spotId": 217,
+    "order": 2,
+    "stayMinutes": 20,
+    "description": "石段の男坂を下から見上げ、上からも振り返ってみたい。赤い手すりと街の眺めが、ラストシーンと重なる。境内で参拝も忘れずに。"
+  },
+  {
+    "id": 300,
+    "courseId": 46,
+    "spotId": 218,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "駅前の大通りに架かる歩道橋。立ち止まるときは通行の邪魔にならないように端へ寄る。"
+  },
+  {
+    "id": 301,
+    "courseId": 46,
+    "spotId": 219,
+    "order": 4,
+    "stayMinutes": 10,
+    "description": "絵画館の正面へ。工事で館内には入れないが、並木道の方へ延びる広い眺めは見ておきたい。"
+  },
+  {
+    "id": 302,
+    "courseId": 46,
+    "spotId": 220,
+    "order": 5,
+    "stayMinutes": 10,
+    "description": "絵画館を背に、青山通りまで並木道を歩く。振り返ると、並木の奥に絵画館のドームが見える。"
+  },
+  {
+    "id": 303,
+    "courseId": 46,
+    "spotId": 221,
+    "order": 6,
+    "stayMinutes": 40,
+    "description": "青山の街を抜けて六本木へ。逆円すい形の柱の上に載ったカフェが、瀧と奥寺先輩のデートの場所。ロビーは展覧会の券がなくても入れる。"
+  },
+  {
+    "id": 304,
+    "courseId": 46,
+    "spotId": 222,
+    "order": 7,
+    "title": "ゴール：乃木坂駅",
+    "description": "美術館に直結する6番出口から駅へ。"
+  },
+  {
+    "id": 305,
+    "courseId": 47,
+    "spotId": 223,
+    "order": 1,
+    "title": "出発：月島駅",
+    "description": "6番出口から佃の町へ。高層マンションの足元に、低い家並みと路地が残る。"
+  },
+  {
+    "id": 306,
+    "courseId": 47,
+    "spotId": 224,
+    "order": 2,
+    "stayMinutes": 10,
+    "description": "零が川本家へ向かうときに渡る赤い橋。橋の上からは、佃堀の船だまりと高層マンションが見える。"
+  },
+  {
+    "id": 307,
+    "courseId": 47,
+    "spotId": 103,
+    "order": 3,
+    "stayMinutes": 15,
+    "description": "橋を渡った先にある佃の鎮守。アニメでは第1話で、零が川本家へ向かう途中に描かれた。周りには佃煮の老舗もある。"
+  },
+  {
+    "id": 308,
+    "courseId": 47,
+    "spotId": 225,
+    "order": 4,
+    "stayMinutes": 15,
+    "description": "灯台のモニュメントを目印に川辺へ。ひなたが涙した場面の舞台で、日が暮れると対岸の明かりが水面に映る。"
+  },
+  {
+    "id": 309,
+    "courseId": 47,
+    "spotId": 226,
+    "order": 5,
+    "stayMinutes": 10,
+    "description": "白いケーブルの間を歩いて新川へ。零が何度も行き来した橋で、上流に永代橋とスカイツリーが見える。"
+  },
+  {
+    "id": 310,
+    "courseId": 47,
+    "spotId": 227,
+    "order": 6,
+    "stayMinutes": 10,
+    "description": "橋を渡ったら隅田川テラスへ下りる。三角形の骨組みが目印。零の住む六月町のモデルとされる川べりを眺めて休みたい。"
+  },
+  {
+    "id": 311,
+    "courseId": 47,
+    "spotId": 228,
+    "order": 7,
+    "title": "ゴール：八丁堀駅",
+    "description": "南高橋を渡り、八丁堀の町を抜けて駅へ。"
+  },
+  {
+    "id": 312,
+    "courseId": 48,
+    "spotId": 229,
+    "order": 1,
+    "title": "出発：聖蹟桜ヶ丘駅",
+    "description": "改札を出る前に、ホームで接近メロディーの「カントリー・ロード」を聞いておきたい。"
+  },
+  {
+    "id": 313,
+    "courseId": 48,
+    "spotId": 230,
+    "order": 2,
+    "stayMinutes": 10,
+    "description": "窓から中をのぞいてみる。近くの案内マップで、これから歩くモデル地の場所を確かめられる。"
+  },
+  {
+    "id": 314,
+    "courseId": 48,
+    "spotId": 231,
+    "order": 3,
+    "stayMinutes": 15,
+    "description": "橋を渡り、坂の曲がりを縫う階段を上る。雫が図書館へ急いだ道を思い浮かべながら、公園で街の眺めを楽しむ。"
+  },
+  {
+    "id": 315,
+    "courseId": 48,
+    "spotId": 232,
+    "order": 4,
+    "stayMinutes": 10,
+    "description": "坂の上の住宅地にある小さな神社。杉村が雫に思いを告げる場面の舞台とされる。"
+  },
+  {
+    "id": 316,
+    "courseId": 48,
+    "spotId": 233,
+    "order": 5,
+    "stayMinutes": 20,
+    "description": "丸い交差点をぐるりと一周。ムーンを追いかけた雫の気分で、道が集まる景色を眺めたい。"
+  },
+  {
+    "id": 317,
+    "courseId": 48,
+    "spotId": 229,
+    "order": 6,
+    "title": "ゴール：聖蹟桜ヶ丘駅",
+    "description": "同じ丘を下りて駅へ戻る。上りでは背中側だった街の眺めが、帰りは正面に広がる。"
+  },
+  {
+    "id": 318,
+    "courseId": 49,
+    "spotId": 234,
+    "order": 1,
+    "title": "出発：亀有駅 北口",
+    "stayMinutes": 10,
+    "description": "改札横のラックで銅像めぐりマップを手に入れたら、北口へ。両津勘吉像と、交番の近くの麗子像を探す。"
+  },
+  {
+    "id": 319,
+    "courseId": 49,
+    "spotId": 235,
+    "order": 2,
+    "stayMinutes": 10,
+    "description": "ベンチの両さんの隣に座って記念撮影ができる。"
+  },
+  {
+    "id": 320,
+    "courseId": 49,
+    "spotId": 236,
+    "order": 3,
+    "stayMinutes": 30,
+    "description": "駅の南側へ回る。駅前では両津、中川、麗子の像が迎える。1階だけなら無料で見学でき、展示をすべて見るなら予約しておきたい。"
+  },
+  {
+    "id": 321,
+    "courseId": 49,
+    "spotId": 237,
+    "order": 4,
+    "stayMinutes": 15,
+    "description": "狛亀と、「少年よ、あの星を目指せ！両さん像」を見る。両さんの絵馬に願いを書いていくのもいい。"
+  },
+  {
+    "id": 322,
+    "courseId": 49,
+    "spotId": 238,
+    "order": 5,
+    "title": "柴又駅前 寅さんとさくらの像",
+    "stayMinutes": 10,
+    "description": "住宅地を抜けて柴又へ。旅に出る寅さんと、見送るさくらの視線が合う位置に立ってみる。"
+  },
+  {
+    "id": 323,
+    "courseId": 49,
+    "spotId": 239,
+    "order": 6,
+    "stayMinutes": 35,
+    "description": "草だんごの店や川魚料理の店が並ぶ参道を通って二天門へ。帝釈堂の彫刻と庭園は有料で見学できる。"
+  },
+  {
+    "id": 324,
+    "courseId": 49,
+    "spotId": 240,
+    "order": 7,
+    "stayMinutes": 20,
+    "description": "帝釈天の裏手から山本亭へ。縁側から庭を眺めてひと休み。"
+  },
+  {
+    "id": 325,
+    "courseId": 49,
+    "spotId": 241,
+    "order": 8,
+    "stayMinutes": 40,
+    "description": "「くるまや」のセットの中に入って、映画の茶の間を見る。"
+  },
+  {
+    "id": 326,
+    "courseId": 49,
+    "spotId": 242,
+    "order": 9,
+    "stayMinutes": 15,
+    "description": "土手を越えて河川敷へ。乗船しなくても、川岸から手漕ぎの舟と対岸の緑を眺められる。"
+  },
+  {
+    "id": 327,
+    "courseId": 49,
+    "spotId": 243,
+    "order": 10,
+    "title": "ゴール：新柴又駅",
+    "description": "江戸川の土手を下流へ歩き、新柴又駅へ。"
   }
 ]

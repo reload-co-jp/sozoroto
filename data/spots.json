@@ -5280,5 +5280,646 @@
     "categories": [],
     "tags": [],
     "areaId": 19
+  },
+  {
+    "id": 216,
+    "slug": "yotsuya-station",
+    "name": "四ツ谷駅",
+    "description": "JRと東京メトロが乗り入れる駅。江戸城外堀の四谷見附の跡にある。",
+    "address": "東京都新宿区四谷1丁目",
+    "latitude": 35.68488,
+    "longitude": 139.73025,
+    "access": "四ツ谷駅（JR・東京メトロ）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi"
+    ],
+    "areaId": 20
+  },
+  {
+    "id": 217,
+    "slug": "suga-shrine-yotsuya",
+    "name": "須賀神社（四谷）",
+    "description": "寛永11年（1634年）創建と伝わる四谷の鎮守。境内へ上る石段の男坂は、映画『君の名は。』のポスターやラストシーンに描かれた階段として知られる。社殿には江戸時代の三十六歌仙絵が伝わる。",
+    "address": "東京都新宿区須賀町5",
+    "latitude": 35.68508,
+    "longitude": 139.72334,
+    "access": "四谷三丁目駅（東京メトロ）、信濃町駅（JR）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "神社",
+      "街並み"
+    ],
+    "tags": [
+      "jinja",
+      "sakamichi",
+      "seichi"
+    ],
+    "areaId": 20,
+    "imageUrl": "/images/spots/spot-217.jpg",
+    "imageCredit": {
+      "author": "Hisagi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suga_Shrine_stairs_high-angle_20161113-064246.jpg"
+    }
+  },
+  {
+    "id": 218,
+    "slug": "shinanomachi-footbridge",
+    "name": "信濃町駅前歩道橋",
+    "description": "信濃町駅前の外苑東通りに架かる歩道橋。映画『君の名は。』では、瀧が三葉に電話をかけようとする場面などに繰り返し登場する。橋の上からは線路と神宮外苑の緑、新宿方面のビル群が見える。",
+    "address": "東京都新宿区南元町",
+    "latitude": 35.679526,
+    "longitude": 139.719748,
+    "access": "信濃町駅（JR）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "橋",
+      "街並み"
+    ],
+    "tags": [
+      "hashi",
+      "seichi"
+    ],
+    "areaId": 20,
+    "imageUrl": "/images/spots/spot-218.jpg",
+    "imageCredit": {
+      "author": "Hisagi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinanomachi_eki-mae_footbridge_20161107-155952.jpg"
+    }
+  },
+  {
+    "id": 219,
+    "slug": "meiji-memorial-picture-gallery",
+    "name": "聖徳記念絵画館",
+    "description": "明治天皇と昭憲皇太后の生涯を描いた80点の壁画を収める、1926年完成の石張りの建物。中央のドームが神宮外苑の象徴で、国の重要文化財に指定されている。映画『君の名は。』では、絵画館前が高校生たちの歩く場面に描かれた。",
+    "address": "東京都新宿区霞ヶ丘町1-1",
+    "latitude": 35.6779,
+    "longitude": 139.71815,
+    "access": "信濃町駅（JR）、国立競技場駅（都営）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "建築",
+      "歴史",
+      "美術館"
+    ],
+    "tags": [
+      "kenchiku",
+      "rekishi",
+      "museum",
+      "seichi"
+    ],
+    "areaId": 20,
+    "imageUrl": "/images/spots/spot-219.jpg",
+    "imageCredit": {
+      "author": "Suginami",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%81%96%E5%BE%B3%E8%A8%98%E5%BF%B5%E7%B5%B5%E7%94%BB%E9%A4%A8.jpg"
+    }
+  },
+  {
+    "id": 220,
+    "slug": "jingu-gaien-ginkgo-avenue",
+    "name": "神宮外苑いちょう並木",
+    "description": "青山通りから神宮外苑へ約300m続く、146本のイチョウの並木道。奥へ行くほど木が低くなるよう並べられ、突き当たりの聖徳記念絵画館が遠くに見える遠近法の景色がつくられている。黄葉は例年11月下旬から12月上旬が見ごろ。",
+    "address": "東京都港区北青山2丁目",
+    "latitude": 35.6738,
+    "longitude": 139.7197,
+    "access": "外苑前駅（東京メトロ）、青山一丁目駅（東京メトロ・都営）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み",
+      "公園"
+    ],
+    "tags": [
+      "gairoju",
+      "shokubutsu"
+    ],
+    "areaId": 20
+  },
+  {
+    "id": 221,
+    "slug": "national-art-center-tokyo",
+    "name": "国立新美術館",
+    "description": "黒川紀章が設計し、2007年に開館した美術館。波打つガラスの壁の内側に、逆円すい形の柱が立つ吹き抜けのロビーがある。2階の「サロン・ド・テ ロンド」は、映画『君の名は。』で瀧と奥寺先輩がデートで訪れるカフェのモデル。",
+    "address": "東京都港区六本木7-22-2",
+    "latitude": 35.66534,
+    "longitude": 139.72644,
+    "officialUrl": "https://www.nact.jp/",
+    "access": "乃木坂駅（東京メトロ）、六本木駅（東京メトロ・都営）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "美術館",
+      "建築",
+      "カフェ"
+    ],
+    "tags": [
+      "museum",
+      "kenchiku",
+      "art",
+      "cafe",
+      "seichi"
+    ],
+    "areaId": 20
+  },
+  {
+    "id": 222,
+    "slug": "nogizaka-station",
+    "name": "乃木坂駅",
+    "description": "国立新美術館に直結する東京メトロ千代田線の駅。",
+    "address": "東京都港区南青山1丁目",
+    "latitude": 35.665731,
+    "longitude": 139.725606,
+    "access": "乃木坂駅（東京メトロ）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 20
+  },
+  {
+    "id": 223,
+    "slug": "tsukishima-station",
+    "name": "月島駅",
+    "description": "東京メトロ有楽町線と都営大江戸線の駅。佃や月島の街歩きの起点になる。",
+    "address": "東京都中央区佃2丁目",
+    "latitude": 35.665362,
+    "longitude": 139.784017,
+    "access": "月島駅（東京メトロ・都営）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "shimamachi"
+    ],
+    "areaId": 15
+  },
+  {
+    "id": 224,
+    "slug": "tsukuda-kobashi",
+    "name": "佃小橋",
+    "description": "佃堀に架かる朱塗りの欄干の橋。漫画『3月のライオン』では、桐山零が川本家へ向かう途中に渡る赤い橋として何度も描かれる。船だまりの水面の向こうに高層マンションが並び、佃の新旧の風景がひと目に収まる。",
+    "address": "東京都中央区佃1丁目",
+    "latitude": 35.667274,
+    "longitude": 139.783352,
+    "access": "月島駅（東京メトロ・都営）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "橋",
+      "川・水辺"
+    ],
+    "tags": [
+      "hashi",
+      "shimamachi",
+      "seichi"
+    ],
+    "areaId": 15,
+    "imageUrl": "/images/spots/spot-224.jpg",
+    "imageCredit": {
+      "author": "Abasaa",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsukuda-Kobashi.JPG"
+    }
+  },
+  {
+    "id": 225,
+    "slug": "tsukuda-park",
+    "name": "佃公園と石川島灯台",
+    "description": "隅田川に沿って延びる公園。幕末の1866年に石川島の人足寄場の人足たちが築いた灯台を模した、六角形のモニュメントが立つ。漫画『3月のライオン』では、ひなたが亡き母を思って涙する川辺の舞台になった。春は桜の名所。",
+    "address": "東京都中央区佃1丁目",
+    "latitude": 35.6688,
+    "longitude": 139.78276,
+    "access": "月島駅（東京メトロ・都営）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "公園",
+      "川・水辺",
+      "歴史"
+    ],
+    "tags": [
+      "park",
+      "kawazoi",
+      "rekishi",
+      "seichi"
+    ],
+    "areaId": 15
+  },
+  {
+    "id": 226,
+    "slug": "chuo-ohashi",
+    "name": "中央大橋",
+    "description": "佃と新川を結び、1993年に開通した斜張橋。白い主塔から延びるケーブルが美しい。『3月のライオン』では、零が暮らす六月町と、川本家のある三月町の間に架かる橋のモデルとされる。上流には永代橋と東京スカイツリーが見える。",
+    "address": "東京都中央区新川2丁目・佃2丁目",
+    "latitude": 35.67185,
+    "longitude": 139.78437,
+    "access": "月島駅（東京メトロ・都営）、八丁堀駅（JR・東京メトロ）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "橋",
+      "川・水辺"
+    ],
+    "tags": [
+      "hashi",
+      "kawazoi",
+      "kenchiku",
+      "seichi"
+    ],
+    "areaId": 15,
+    "imageUrl": "/images/spots/spot-226.jpg",
+    "imageCredit": {
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chuo_Ohashi_@_Sumida_River_(14043289994).jpg"
+    }
+  },
+  {
+    "id": 227,
+    "slug": "reiganjima-water-level-station",
+    "name": "霊岸島水位観測所",
+    "description": "隅田川テラス沿いに立つ、三角形の骨組みの小さな観測所。明治時代、この地での潮位の観測をもとに東京湾の平均海面が求められ、日本の土地の高さの基準になった。『3月のライオン』にもたびたび描かれている。",
+    "address": "東京都中央区新川2丁目",
+    "latitude": 35.6722,
+    "longitude": 139.7831,
+    "access": "八丁堀駅（JR・東京メトロ）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "歴史",
+      "川・水辺"
+    ],
+    "tags": [
+      "rekishi",
+      "kawazoi",
+      "seichi"
+    ],
+    "areaId": 15
+  },
+  {
+    "id": 228,
+    "slug": "hatchobori-station",
+    "name": "八丁堀駅",
+    "description": "JR京葉線と東京メトロ日比谷線の駅。『3月のライオン』の実写映画では、零が使う駅として登場する。",
+    "address": "東京都中央区八丁堀",
+    "latitude": 35.675009,
+    "longitude": 139.777345,
+    "access": "八丁堀駅（JR・東京メトロ）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi"
+    ],
+    "areaId": 15
+  },
+  {
+    "id": 229,
+    "slug": "seiseki-sakuragaoka-station",
+    "name": "聖蹟桜ヶ丘駅",
+    "description": "京王線の駅。映画『耳をすませば』に出てくる駅のモデルとされ、列車の接近メロディーに「カントリー・ロード」が流れる。",
+    "address": "東京都多摩市関戸1丁目",
+    "latitude": 35.650772,
+    "longitude": 139.446828,
+    "access": "聖蹟桜ヶ丘駅（京王）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi"
+    ],
+    "areaId": 21,
+    "imageUrl": "/images/spots/spot-229.jpg",
+    "imageCredit": {
+      "author": "ITA-ATU",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seiseki-Sakuragaoka_Station_gate.jpg"
+    }
+  },
+  {
+    "id": 230,
+    "slug": "seishun-no-post",
+    "name": "青春のポスト",
+    "description": "聖蹟桜ヶ丘駅の西口近くにある、映画『耳をすませば』の「地球屋」をモチーフにしたポスト型のモニュメント。2012年につくられ、窓をのぞくと店の中を思わせる飾りが見える。そばにはモデル地の案内マップも立っている。",
+    "address": "東京都多摩市関戸1丁目",
+    "latitude": 35.650362,
+    "longitude": 139.446839,
+    "access": "聖蹟桜ヶ丘駅（京王）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi",
+      "art"
+    ],
+    "areaId": 21
+  },
+  {
+    "id": 231,
+    "slug": "irohazaka-sakura-park",
+    "name": "いろは坂桜公園",
+    "description": "丘の上の住宅地へ曲がりくねって上る、いろは坂の途中の公園。坂は映画『耳をすませば』で雫が図書館へ通った道のモデルとされ、作中の図書館はこの公園のあたりに建つ。車道の曲がりを縫う階段からは、街並みが見渡せる。",
+    "address": "東京都多摩市桜ヶ丘4丁目",
+    "latitude": 35.645697,
+    "longitude": 139.444755,
+    "access": "聖蹟桜ヶ丘駅（京王）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "公園",
+      "街並み"
+    ],
+    "tags": [
+      "park",
+      "sakamichi",
+      "seichi"
+    ],
+    "areaId": 21,
+    "imageUrl": "/images/spots/spot-231.jpg",
+    "imageCredit": {
+      "author": "Konaine",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%9A%E6%91%A9%E5%B8%82%E3%80%8C%E3%81%84%E3%82%8D%E3%81%AF%E5%9D%82%E3%80%8D%E3%81%AE%E9%9A%8E%E6%AE%B5130806.jpg"
+    }
+  },
+  {
+    "id": 232,
+    "slug": "konpiragu-sakuragaoka",
+    "name": "金比羅宮（桜ヶ丘）",
+    "description": "いろは坂を上った先、住宅地の中にある小さな神社。映画『耳をすませば』で、同級生の杉村が雫に思いを打ち明ける神社のモデルといわれている。いろは坂桜公園からすぐの場所にあり、散歩の途中に立ち寄りやすい。",
+    "address": "東京都多摩市桜ヶ丘4丁目",
+    "latitude": 35.644734,
+    "longitude": 139.445365,
+    "access": "聖蹟桜ヶ丘駅（京王）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "神社"
+    ],
+    "tags": [
+      "jinja",
+      "seichi"
+    ],
+    "areaId": 21
+  },
+  {
+    "id": 233,
+    "slug": "sakuragaoka-rotary",
+    "name": "桜ヶ丘ロータリー",
+    "description": "いろは坂を上りきった住宅地の真ん中にある円形の交差点。映画『耳をすませば』で、猫のムーンを追いかけた雫が「地球屋」にたどり着く場所のモデルといわれる。地球屋の建物は実在しないが、丸い道と店の並びに作中の空気が残る。",
+    "address": "東京都多摩市桜ヶ丘2丁目",
+    "latitude": 35.640788,
+    "longitude": 139.444507,
+    "access": "聖蹟桜ヶ丘駅（京王）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi"
+    ],
+    "areaId": 21
+  },
+  {
+    "id": 234,
+    "slug": "kameari-station",
+    "name": "亀有駅 北口",
+    "description": "JR常磐線の駅。北口を出ると、制服姿の両津勘吉像が迎える。",
+    "address": "東京都葛飾区亀有5丁目",
+    "latitude": 35.766868,
+    "longitude": 139.847859,
+    "access": "亀有駅（JR）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi"
+    ],
+    "areaId": 22,
+    "imageUrl": "/images/spots/spot-234.jpg",
+    "imageCredit": {
+      "author": "Nesnad",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kameari_Station_-_south_exit_-_July_21_2018.jpg"
+    }
+  },
+  {
+    "id": 235,
+    "slug": "kameari-park",
+    "name": "亀有公園",
+    "description": "亀有駅北口から歩いてすぐの公園。漫画『こちら葛飾区亀有公園前派出所』の題名に入る公園で、ベンチに座る「ひとやすみ両さん像」と「ダブルピース両さん像」がある。題名の派出所は架空だが、駅の北口には実際の交番がある。",
+    "address": "東京都葛飾区亀有5丁目",
+    "latitude": 35.767841,
+    "longitude": 139.848703,
+    "access": "亀有駅（JR）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "公園"
+    ],
+    "tags": [
+      "park",
+      "seichi"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 236,
+    "slug": "kochikame-museum",
+    "name": "こち亀記念館",
+    "description": "漫画『こちら葛飾区亀有公園前派出所』の世界を体験できる、2025年3月開館の施設。両さんが部長に内緒で建ててしまったという設定で、外観は漫画のコマ割りのよう。1階は無料で入れ、上の階の展示は公式サイトからの事前予約制。",
+    "address": "東京都葛飾区亀有3-32-17",
+    "latitude": 35.765115,
+    "longitude": 139.850244,
+    "officialUrl": "https://www.city.katsushika.lg.jp/institution/1030225/1030227/1037739.html",
+    "access": "亀有駅（JR）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "博物館"
+    ],
+    "tags": [
+      "museum",
+      "seichi"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 237,
+    "slug": "kameari-katori-shrine",
+    "name": "亀有香取神社",
+    "description": "武神の経津主大神をまつる亀有の鎮守。狛犬の代わりに「狛亀」が社を守る。『こち亀』に描かれた神社としても知られ、境内には「少年よ、あの星を目指せ！両さん像」が立ち、両さんの絵馬も授与されている。",
+    "address": "東京都葛飾区亀有3-42-24",
+    "latitude": 35.76583,
+    "longitude": 139.851226,
+    "access": "亀有駅（JR）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "神社"
+    ],
+    "tags": [
+      "jinja",
+      "seichi"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 238,
+    "slug": "shibamata-station-torasan",
+    "name": "柴又駅前 フーテンの寅像と見送るさくら像",
+    "description": "映画『男はつらいよ』の舞台、柴又の玄関口。改札を出ると、旅立ちぎわに振り返る車寅次郎の像と、兄を見送る妹さくらの像が向かい合う。柴又駅はシリーズのほとんどの作品に登場し、兄妹の別れの場面が繰り返し撮影された。",
+    "address": "東京都葛飾区柴又4丁目",
+    "latitude": 35.756953,
+    "longitude": 139.875719,
+    "access": "柴又駅（京成）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "seichi",
+      "retro"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 239,
+    "slug": "shibamata-taishakuten",
+    "name": "柴又帝釈天（題経寺）",
+    "description": "寛永6年（1629年）開創と伝わる日蓮宗の寺。映画『男はつらいよ』の寅さんが産湯をつかったと名乗る寺で、二天門や帝釈堂がシリーズを通して映る。帝釈堂の外側を飾る法華経説話の木彫りは、彫刻ギャラリーから間近に見られる。",
+    "address": "東京都葛飾区柴又7-10-3",
+    "latitude": 35.7583964,
+    "longitude": 139.8778477,
+    "officialUrl": "http://www.taishakuten.or.jp/",
+    "access": "柴又駅（京成）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "寺",
+      "歴史",
+      "建築"
+    ],
+    "tags": [
+      "tera",
+      "kenchiku",
+      "rekishi",
+      "shimamachi",
+      "seichi"
+    ],
+    "areaId": 22,
+    "imageUrl": "/images/spots/spot-239.jpg",
+    "imageCredit": {
+      "author": "Aimaimyi",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibamata_Taishakuten_-02.jpg"
+    }
+  },
+  {
+    "id": 240,
+    "slug": "yamamoto-tei",
+    "name": "山本亭",
+    "description": "大正末期から昭和初期に建てられた、和風建築に洋風を取り入れた邸宅。カメラ関係の製造業で成功した山本栄之助の住まいで、現在は葛飾区が公開している。座敷から池と滝のある書院庭園を眺めながら、抹茶や和菓子を味わえる。",
+    "address": "東京都葛飾区柴又7-19-32",
+    "latitude": 35.758054,
+    "longitude": 139.880022,
+    "access": "柴又駅（京成）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "建築",
+      "庭園"
+    ],
+    "tags": [
+      "teien",
+      "kenchiku",
+      "retro"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 241,
+    "slug": "torasan-museum",
+    "name": "葛飾柴又寅さん記念館",
+    "description": "映画『男はつらいよ』の世界を紹介する葛飾区の施設。撮影所から移された「くるまや」のセットや、作品の資料が展示されている。隣の山田洋次ミュージアムも共通の入館券で見学でき、屋上は江戸川の土手につながる柴又公園になっている。",
+    "address": "東京都葛飾区柴又6-22-19",
+    "latitude": 35.757167,
+    "longitude": 139.880507,
+    "access": "柴又駅（京成）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "博物館"
+    ],
+    "tags": [
+      "museum",
+      "retro",
+      "seichi"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 242,
+    "slug": "yagiri-no-watashi",
+    "name": "矢切の渡し",
+    "description": "柴又と対岸の松戸市矢切を手漕ぎの舟で結ぶ、江戸時代初期から続く渡し場。伊藤左千夫の小説『野菊の墓』や、1983年に細川たかしが歌った「矢切の渡し」の舞台としても知られ、『男はつらいよ』第1作では寅さんがこの舟で帰ってくる。",
+    "address": "東京都葛飾区柴又7-18先",
+    "latitude": 35.75923,
+    "longitude": 139.882982,
+    "access": "柴又駅（京成）、新柴又駅（北総）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "川・水辺",
+      "歴史"
+    ],
+    "tags": [
+      "kawazoi",
+      "rekishi",
+      "seichi"
+    ],
+    "areaId": 22
+  },
+  {
+    "id": 243,
+    "slug": "shin-shibamata-station",
+    "name": "新柴又駅",
+    "description": "北総線の駅。江戸川の土手から近く、柴又の南の玄関口になっている。",
+    "address": "東京都葛飾区柴又5丁目",
+    "latitude": 35.7512,
+    "longitude": 139.8789,
+    "access": "新柴又駅（北総）",
+    "createdAt": "2026-12-27T00:00:00Z",
+    "updatedAt": "2026-12-27T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 22
   }
 ]
