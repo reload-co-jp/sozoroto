@@ -5921,5 +5921,703 @@
     ],
     "tags": [],
     "areaId": 22
+  },
+  {
+    "id": 244,
+    "slug": "roppongi-station",
+    "name": "六本木駅",
+    "description": "東京メトロ日比谷線と都営大江戸線の駅。六本木交差点の南側から、芋洗坂が麻布十番の方へ下っている。",
+    "address": "東京都港区六本木",
+    "latitude": 35.663315,
+    "longitude": 139.732781,
+    "access": "六本木駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 23
+  },
+  {
+    "id": 245,
+    "slug": "imoaraizaka",
+    "name": "芋洗坂",
+    "description": "六本木交差点の近くから南へ下る坂。芋問屋があったことが名の由来という。本来の芋洗坂は麻布警察署裏へ上る道を指したが、明治以降に六本木交差点へ通じる道ができ、こちらをその名で呼ぶ人が多くなった。",
+    "address": "東京都港区六本木5・6丁目",
+    "latitude": 35.660688,
+    "longitude": 139.732739,
+    "access": "六本木駅（東京メトロ・都営）、麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "sakamichi"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 246,
+    "slug": "toriizaka",
+    "name": "鳥居坂",
+    "description": "六本木の台地から麻布十番の側へ下る坂。江戸時代の半ばまで、坂の東側に大名の鳥居家の屋敷があったことから名が付いた。元禄年間（1688〜1703年）ごろに開かれた道とされる。",
+    "address": "東京都港区六本木5丁目",
+    "latitude": 35.659629,
+    "longitude": 139.734466,
+    "access": "麻布十番駅（東京メトロ・都営）、六本木駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "rekishi"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 247,
+    "slug": "kurayamizaka-azabu",
+    "name": "暗闇坂（麻布）",
+    "description": "麻布十番の側から元麻布の一本松へ上る、曲がりのある坂。樹木が暗いほどおい茂っていたことから名付けられたという。かつての宮村町を通るため、宮村坂とも呼ばれた。",
+    "address": "東京都港区元麻布1・3丁目",
+    "latitude": 35.655963,
+    "longitude": 139.732513,
+    "access": "麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "rekishi"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 248,
+    "slug": "azabu-ipponmatsu",
+    "name": "麻布一本松",
+    "description": "暗闇坂、大黒坂、狸坂、一本松坂の4つの坂が集まる場所に立つ松。平安時代の武将、源経基の伝説が残り、古くから植え継がれてきた。",
+    "address": "東京都港区元麻布1丁目",
+    "latitude": 35.655037,
+    "longitude": 139.732316,
+    "access": "麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "rekishi",
+      "shiseki"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 249,
+    "slug": "sendaizaka-azabu",
+    "name": "仙台坂（麻布）",
+    "description": "元麻布と南麻布の境を東へ下る坂。坂の南側一帯に仙台藩伊達家の下屋敷があったことから、この名で呼ばれるようになった。",
+    "address": "東京都港区元麻布1丁目・南麻布1丁目",
+    "latitude": 35.652157,
+    "longitude": 139.731641,
+    "access": "麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "rekishi"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 250,
+    "slug": "azabusan-zenpukuji",
+    "name": "麻布山善福寺",
+    "description": "空海が開いたと伝わる古刹で、のちに浄土真宗の寺となった。幕末には初代アメリカ公使館が置かれ、ハリスが滞在した。境内の大きなイチョウは国の天然記念物に指定されている。",
+    "address": "東京都港区元麻布1-6-21",
+    "latitude": 35.65319,
+    "longitude": 139.733186,
+    "access": "麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "寺",
+      "歴史"
+    ],
+    "tags": [
+      "tera",
+      "shiseki",
+      "rekishi"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 251,
+    "slug": "patio-juban",
+    "name": "パティオ十番",
+    "description": "麻布十番商店街の中ほどにある、木々に囲まれた石畳の広場。ベンチがあり、坂歩きの休憩に向く。",
+    "address": "東京都港区麻布十番2丁目",
+    "latitude": 35.655174,
+    "longitude": 139.735124,
+    "access": "麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "商店街",
+      "街並み"
+    ],
+    "tags": [
+      "shotengai"
+    ],
+    "areaId": 23
+  },
+  {
+    "id": 252,
+    "slug": "azabu-juban-station",
+    "name": "麻布十番駅",
+    "description": "東京メトロ南北線と都営大江戸線の駅。麻布の台地の東のふもとにあり、麻布十番商店街の玄関口になっている。",
+    "address": "東京都港区麻布十番",
+    "latitude": 35.655937,
+    "longitude": 139.736912,
+    "access": "麻布十番駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 23
+  },
+  {
+    "id": 253,
+    "slug": "iidabashi-station-west",
+    "name": "飯田橋駅 西口",
+    "description": "JR飯田橋駅の西口。目の前の牛込橋は江戸城の外堀に架かり、橋を渡って下ると神楽坂下に出る。",
+    "address": "東京都千代田区飯田橋4丁目",
+    "latitude": 35.699976,
+    "longitude": 139.743766,
+    "access": "飯田橋駅（JR・東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 24
+  },
+  {
+    "id": 254,
+    "slug": "karukozaka",
+    "name": "軽子坂",
+    "description": "神楽坂の北側を並んで上る坂。坂下の外堀には船着き場があり、荷を軽籠（かるこ）と呼ばれる縄のもっこで運ぶ軽子たちが周辺に住んでいたことから名が付いた。",
+    "address": "東京都新宿区揚場町・神楽坂2丁目",
+    "latitude": 35.701619,
+    "longitude": 139.742558,
+    "access": "飯田橋駅（JR・東京メトロ・都営）、牛込神楽坂駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "rekishi"
+    ],
+    "areaId": 24
+  },
+  {
+    "id": 255,
+    "slug": "hyogo-yokocho",
+    "name": "兵庫横丁",
+    "description": "料亭や黒塀が並ぶ石畳の路地。兵庫は武器庫を意味し、戦国時代に牛込城の武器庫があったことに由来すると伝わる。ゆるやかな石段と曲がり角が続く。",
+    "address": "東京都新宿区神楽坂4丁目",
+    "latitude": 35.70245,
+    "longitude": 139.739842,
+    "access": "牛込神楽坂駅（都営）、飯田橋駅（JR・東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "roji",
+      "retro"
+    ],
+    "areaId": 24
+  },
+  {
+    "id": 256,
+    "slug": "zenkokuji-bishamonten",
+    "name": "善國寺（神楽坂の毘沙門天）",
+    "description": "「神楽坂の毘沙門さま」と親しまれる日蓮宗の寺。文禄4年（1595年）に創建され、寛政年間に火災を経て麹町から神楽坂へ移った。朱塗りの本堂が神楽坂通りに面して立つ。",
+    "address": "東京都新宿区神楽坂5-36",
+    "latitude": 35.701413,
+    "longitude": 139.73946,
+    "access": "牛込神楽坂駅（都営）、飯田橋駅（JR・東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "寺"
+    ],
+    "tags": [
+      "tera"
+    ],
+    "areaId": 24
+  },
+  {
+    "id": 257,
+    "slug": "sodesurizaka",
+    "name": "袖摺坂",
+    "description": "大久保通りから横寺町へ上る短い石段。両側が高台と垣根に挟まれて狭く、行き交う人の袖がすれ合ったことから名付けられたという。",
+    "address": "東京都新宿区横寺町・箪笥町",
+    "latitude": 35.701064,
+    "longitude": 139.735926,
+    "access": "牛込神楽坂駅（都営）、神楽坂駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "roji",
+      "rekishi"
+    ],
+    "areaId": 24
+  },
+  {
+    "id": 258,
+    "slug": "akagi-shrine-kagurazaka",
+    "name": "赤城神社（神楽坂）",
+    "description": "牛込の総鎮守とされてきた神社。2010年に隈研吾の監修で社殿と境内が建て替えられ、ガラス張りの拝殿が現代的な姿を見せる。高台の端にあり、境内の裏手は急な下りになる。",
+    "address": "東京都新宿区赤城元町1-10",
+    "latitude": 35.704587,
+    "longitude": 139.736032,
+    "access": "神楽坂駅（東京メトロ）、牛込神楽坂駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "神社",
+      "建築"
+    ],
+    "tags": [
+      "jinja",
+      "kenchiku"
+    ],
+    "areaId": 24,
+    "imageUrl": "/images/spots/spot-258.jpg",
+    "imageCredit": {
+      "author": "Guilhem Vellut",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akagi_jinja_Tokyo.jpg"
+    }
+  },
+  {
+    "id": 259,
+    "slug": "kagurazaka-station",
+    "name": "神楽坂駅",
+    "description": "東京メトロ東西線の駅。神楽坂通りを上りきった先にある。",
+    "address": "東京都新宿区矢来町",
+    "latitude": 35.70393,
+    "longitude": 139.734135,
+    "access": "神楽坂駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 24
+  },
+  {
+    "id": 260,
+    "slug": "bunkyo-furusato-history-museum",
+    "name": "文京ふるさと歴史館",
+    "description": "文京区の歴史や文化を紹介する区立の博物館。本郷の台地の上にあり、菊坂へ下る坂道にも近い。",
+    "address": "東京都文京区本郷4-9-29",
+    "latitude": 35.707984,
+    "longitude": 139.756582,
+    "access": "本郷三丁目駅（東京メトロ・都営）、春日駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "博物館"
+    ],
+    "tags": [
+      "museum",
+      "rekishi"
+    ],
+    "areaId": 2
+  },
+  {
+    "id": 261,
+    "slug": "tadonzaka",
+    "name": "炭団坂",
+    "description": "本郷の台地と菊坂の低地を結ぶ、長さ約35mの急な石段。炭団は炭の粉を丸めて固めた燃料のこと。坂上には坪内逍遥の旧居跡が、坂下には樋口一葉が暮らした路地がある。",
+    "address": "東京都文京区本郷4丁目",
+    "latitude": 35.709141,
+    "longitude": 139.756554,
+    "access": "本郷三丁目駅（東京メトロ・都営）、春日駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み",
+      "歴史"
+    ],
+    "tags": [
+      "sakamichi",
+      "rekishi"
+    ],
+    "areaId": 2
+  },
+  {
+    "id": 262,
+    "slug": "abumizaka",
+    "name": "鐙坂",
+    "description": "本郷の住宅地にある長さ33mの急な坂。名の由来は、鐙の製作者の子孫が住んでいたから、形が鐙に似ているからなど諸説ある。片側に石垣が続き、坂の上には言語学者の金田一京助・春彦の旧居跡がある。",
+    "address": "東京都文京区本郷4丁目",
+    "latitude": 35.709538,
+    "longitude": 139.755565,
+    "access": "春日駅（都営）、本郷三丁目駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "sakamichi",
+      "retro"
+    ],
+    "areaId": 2,
+    "imageUrl": "/images/spots/spot-262.jpg",
+    "imageCredit": {
+      "author": "RuinDig/Yuki Uchida",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Bunkyo-Ward-2022_008.jpg"
+    }
+  },
+  {
+    "id": 263,
+    "slug": "former-iseya-pawnshop",
+    "name": "旧伊勢屋質店",
+    "description": "万延元年（1860年）創業の質屋の建物。菊坂に住んだ樋口一葉が、生活が苦しくなるたびに通った店として知られる。跡見学園女子大学が所有し、金曜から日曜のうち年間60日ほど内部を公開している。",
+    "address": "東京都文京区本郷5-9-4",
+    "latitude": 35.710773,
+    "longitude": 139.755488,
+    "access": "春日駅（都営）、後楽園駅（東京メトロ）、本郷三丁目駅（東京メトロ・都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "建築",
+      "歴史"
+    ],
+    "tags": [
+      "kenchiku",
+      "rekishi",
+      "retro"
+    ],
+    "areaId": 2,
+    "imageUrl": "/images/spots/spot-263.jpg",
+    "imageCredit": {
+      "author": "江戸村のとくぞう (Edomura no Tokuzo)",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iseya_Sichiten1.JPG"
+    }
+  },
+  {
+    "id": 264,
+    "slug": "genkakuji-konnyaku-enma",
+    "name": "源覚寺（こんにゃくえんま）",
+    "description": "寛永元年（1624年）開創の浄土宗の寺。眼病平癒の「こんにゃくえんま」で親しまれ、こんにゃくが供えられる。境内には歯痛緩和の塩地蔵もまつられている。",
+    "address": "東京都文京区小石川2-23-14",
+    "latitude": 35.7108,
+    "longitude": 139.751107,
+    "access": "後楽園駅（東京メトロ）、春日駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "寺"
+    ],
+    "tags": [
+      "tera"
+    ],
+    "areaId": 2,
+    "imageUrl": "/images/spots/spot-264.jpg",
+    "imageCredit": {
+      "author": "Higa4",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genkaku-ji_(Koishikawa,_Bunkyo)_01.jpg"
+    }
+  },
+  {
+    "id": 265,
+    "slug": "zenkojizaka-mukunoki",
+    "name": "善光寺坂のムクノキ",
+    "description": "善光寺の前から傳通院の方へ上る善光寺坂の途中に、道を分けるように立つ大木。文京区の天然記念物で、『江戸名所図会』にも描かれたと伝わる。",
+    "address": "東京都文京区小石川3丁目",
+    "latitude": 35.711778,
+    "longitude": 139.748382,
+    "access": "後楽園駅（東京メトロ）、春日駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "sakamichi",
+      "shizen"
+    ],
+    "areaId": 2
+  },
+  {
+    "id": 266,
+    "slug": "takuzosu-inari",
+    "name": "澤蔵司稲荷（慈眼院）",
+    "description": "元和6年（1620年）創建の、傳通院ゆかりの稲荷。傳通院の学寮で3年で宗義を極めた修行僧の澤蔵司が、実は稲荷大明神だったという伝説が残る。",
+    "address": "東京都文京区小石川3-17-12",
+    "latitude": 35.712449,
+    "longitude": 139.74873,
+    "access": "後楽園駅（東京メトロ）、春日駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "神社",
+      "寺"
+    ],
+    "tags": [
+      "jinja",
+      "tera",
+      "rekishi"
+    ],
+    "areaId": 2,
+    "imageUrl": "/images/spots/spot-266.jpg",
+    "imageCredit": {
+      "author": "Higa4",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takuz%C5%8Dsu_Inari_(Koishikawa,_Bunkyo)_09.jpg"
+    }
+  },
+  {
+    "id": 267,
+    "slug": "denzuin",
+    "name": "傳通院",
+    "description": "慶長8年（1603年）、徳川家康が生母のお大の方を葬った浄土宗の寺。寺の名はお大の方の法名にちなむ。学僧の修行の場である関東十八檀林のひとつでもあった。",
+    "address": "東京都文京区小石川3-14-6",
+    "latitude": 35.712481,
+    "longitude": 139.746878,
+    "access": "後楽園駅（東京メトロ）、春日駅（都営）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "寺",
+      "歴史"
+    ],
+    "tags": [
+      "tera",
+      "shiseki",
+      "rekishi"
+    ],
+    "areaId": 2,
+    "imageUrl": "/images/spots/spot-267.jpg",
+    "imageCredit": {
+      "author": "Abasaa",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denzuin_Sanmon_01.JPG"
+    }
+  },
+  {
+    "id": 268,
+    "slug": "korakuen-station",
+    "name": "後楽園駅",
+    "description": "東京メトロ丸ノ内線と南北線の駅。小石川の台地の下にあり、都営地下鉄の春日駅とつながっている。",
+    "address": "東京都文京区春日1丁目",
+    "latitude": 35.70712,
+    "longitude": 139.751637,
+    "access": "後楽園駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 2
+  },
+  {
+    "id": 269,
+    "slug": "kishibojimmae-station",
+    "name": "鬼子母神前駅",
+    "description": "都電荒川線（東京さくらトラム）の停留場。東京メトロ副都心線の雑司が谷駅と隣り合い、鬼子母神堂の参道も近い。",
+    "address": "東京都豊島区雑司が谷3丁目",
+    "latitude": 35.720213,
+    "longitude": 139.714857,
+    "access": "鬼子母神前駅（都電）、雑司が谷駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 25
+  },
+  {
+    "id": 270,
+    "slug": "zoshigaya-kishimojindo",
+    "name": "雑司ヶ谷 鬼子母神堂",
+    "description": "安産や子育ての神として信仰を集める鬼子母神のお堂。寛文4年（1664年）に建てられた本殿は国の重要文化財。境内には大きなイチョウが立つ。",
+    "address": "東京都豊島区雑司が谷3-15-20",
+    "latitude": 35.722106,
+    "longitude": 139.71333,
+    "access": "鬼子母神前駅（都電）、雑司が谷駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "寺",
+      "歴史"
+    ],
+    "tags": [
+      "tera",
+      "rekishi"
+    ],
+    "areaId": 25,
+    "imageUrl": "/images/spots/spot-270.jpg",
+    "imageCredit": {
+      "author": "Suikotei",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoshigaya_Kishimojindo.jpg"
+    }
+  },
+  {
+    "id": 271,
+    "slug": "nozokizaka",
+    "name": "のぞき坂",
+    "description": "目白通りから神田川の低地へ一気に下る急坂。坂の上からのぞき込まないと坂下が見えないほどの傾斜が名の由来とされる。道路標識の勾配は22%で、車が通れる坂では都内でも有数の急さ。",
+    "address": "東京都豊島区高田2丁目",
+    "latitude": 35.71722,
+    "longitude": 139.71368,
+    "access": "雑司が谷駅（東京メトロ）、鬼子母神前駅（都電）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "sakamichi"
+    ],
+    "areaId": 25
+  },
+  {
+    "id": 272,
+    "slug": "konjoin-mejiro-fudo",
+    "name": "金乗院（目白不動尊）と宿坂",
+    "description": "宿坂の途中にある真言宗の寺。江戸五色不動のひとつ目白不動は、もとは関口にあった新長谷寺の本尊で、戦災のあと金乗院に移された。門前の宿坂には、中世に関所があったと伝わる。",
+    "address": "東京都豊島区高田2-12-39",
+    "latitude": 35.71625,
+    "longitude": 139.714797,
+    "access": "雑司が谷駅（東京メトロ）、鬼子母神前駅（都電）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "寺",
+      "街並み"
+    ],
+    "tags": [
+      "tera",
+      "sakamichi",
+      "rekishi"
+    ],
+    "areaId": 25
+  },
+  {
+    "id": 273,
+    "slug": "hinashizaka-fujimizaka",
+    "name": "日無坂と富士見坂",
+    "description": "目白台の上でふたつの坂がY字に分かれる場所。左が文京区と豊島区の境を下る日無坂で、中央に手すりのある細く急な階段。右の富士見坂は車も通れる坂で、分かれ目から街を見下ろせる。",
+    "address": "東京都豊島区高田1丁目・文京区目白台1丁目",
+    "latitude": 35.71655,
+    "longitude": 139.71835,
+    "access": "雑司が谷駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "sakamichi",
+      "retro"
+    ],
+    "areaId": 25
+  },
+  {
+    "id": 274,
+    "slug": "higo-hosokawa-garden",
+    "name": "肥後細川庭園",
+    "description": "熊本藩主の細川家の下屋敷、のちに本邸となった屋敷の跡にある区立庭園。目白台の斜面を生かした池泉回遊式で、入園は無料。大正時代に建てられた松声閣が残る。",
+    "address": "東京都文京区目白台1-1-22",
+    "latitude": 35.713261,
+    "longitude": 139.722365,
+    "access": "早稲田駅（都電）、江戸川橋駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "庭園"
+    ],
+    "tags": [
+      "teien",
+      "shizen"
+    ],
+    "areaId": 25
+  },
+  {
+    "id": 275,
+    "slug": "munatsukizaka-sekiguchi",
+    "name": "胸突坂（関口）",
+    "description": "永青文庫の前から神田川の駒塚橋へ下る、長さ約65mの急な階段。水神社と関口芭蕉庵に挟まれた木陰の細道で、途中に腰を下ろせる場所がある。胸を突くほど急なことから名が付いたとされる。",
+    "address": "東京都文京区関口2丁目・目白台1丁目",
+    "latitude": 35.712512,
+    "longitude": 139.723509,
+    "access": "早稲田駅（都電）、江戸川橋駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [
+      "sakamichi",
+      "shizen"
+    ],
+    "areaId": 25
+  },
+  {
+    "id": 276,
+    "slug": "edogawabashi-station",
+    "name": "江戸川橋駅",
+    "description": "東京メトロ有楽町線の駅。神田川に架かる江戸川橋のたもとにあり、江戸川公園まで歩いてすぐ。",
+    "address": "東京都文京区関口1丁目",
+    "latitude": 35.709516,
+    "longitude": 139.733564,
+    "access": "江戸川橋駅（東京メトロ）",
+    "createdAt": "2026-12-29T00:00:00Z",
+    "updatedAt": "2026-12-29T00:00:00Z",
+    "categories": [
+      "街並み"
+    ],
+    "tags": [],
+    "areaId": 25
   }
 ]
