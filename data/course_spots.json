@@ -2674,5 +2674,293 @@
     "order": 10,
     "title": "ゴール：新柴又駅",
     "description": "江戸川の土手を下流へ歩き、新柴又駅へ。"
+  },
+  {
+    "id": 328,
+    "courseId": 50,
+    "spotId": 244,
+    "order": 1,
+    "title": "出発：六本木駅",
+    "description": "六本木交差点の近くから、にぎやかな通りを背に南へ向かう。"
+  },
+  {
+    "id": 329,
+    "courseId": 50,
+    "spotId": 245,
+    "order": 2,
+    "stayMinutes": 5,
+    "description": "飲食店の並ぶゆるやかな坂を下る。途中で合流する饂飩坂は、江戸時代にうどん屋があったことが名の由来。"
+  },
+  {
+    "id": 330,
+    "courseId": 50,
+    "spotId": 246,
+    "order": 3,
+    "stayMinutes": 5,
+    "description": "芋洗坂を下って東へ回り、鳥居坂へ。まっすぐな坂の上から麻布十番の方を見下ろす。"
+  },
+  {
+    "id": 331,
+    "courseId": 50,
+    "spotId": 247,
+    "order": 4,
+    "stayMinutes": 5,
+    "description": "大通りを渡り、曲がりながら上る坂へ。両側の石垣や木々に、名前の由来を思わせる雰囲気が残る。"
+  },
+  {
+    "id": 332,
+    "courseId": 50,
+    "spotId": 248,
+    "order": 5,
+    "stayMinutes": 10,
+    "description": "4つの坂が集まる場所。狸坂は、人を化かす狸が出たという言い伝えが名の由来。"
+  },
+  {
+    "id": 333,
+    "courseId": 50,
+    "spotId": 249,
+    "order": 6,
+    "stayMinutes": 5,
+    "description": "一本松坂を南へ歩き、仙台坂上から坂を下る。"
+  },
+  {
+    "id": 334,
+    "courseId": 50,
+    "spotId": 250,
+    "order": 7,
+    "stayMinutes": 15,
+    "description": "門をくぐって境内へ。枝から気根を垂らす大イチョウを見上げる。"
+  },
+  {
+    "id": 335,
+    "courseId": 50,
+    "spotId": 251,
+    "order": 8,
+    "stayMinutes": 15,
+    "description": "商店街へ出て、広場のベンチでひと休み。たい焼きや豆菓子など、商店街の味を探すのも楽しい。"
+  },
+  {
+    "id": 336,
+    "courseId": 50,
+    "spotId": 252,
+    "order": 9,
+    "title": "ゴール：麻布十番駅",
+    "description": "商店街を抜けて麻布十番駅へ。"
+  },
+  {
+    "id": 337,
+    "courseId": 51,
+    "spotId": 253,
+    "order": 1,
+    "title": "出発：飯田橋駅 西口",
+    "description": "西口を出て牛込橋を渡り、外堀を見ながら坂下へ。"
+  },
+  {
+    "id": 338,
+    "courseId": 51,
+    "spotId": 254,
+    "order": 2,
+    "stayMinutes": 5,
+    "description": "神楽坂通りの北側を並んで上る坂。表通りより人が少なく、落ち着いて歩ける。"
+  },
+  {
+    "id": 339,
+    "courseId": 51,
+    "spotId": 255,
+    "order": 3,
+    "stayMinutes": 10,
+    "description": "坂を上った先の本多横丁から路地へ。石畳と黒塀の続く曲がり道をゆっくり進む。"
+  },
+  {
+    "id": 340,
+    "courseId": 51,
+    "spotId": 256,
+    "order": 4,
+    "stayMinutes": 10,
+    "description": "路地を抜けて神楽坂通りへ。通りに面した朱塗りの本堂に参拝する。"
+  },
+  {
+    "id": 341,
+    "courseId": 51,
+    "spotId": 257,
+    "order": 5,
+    "stayMinutes": 5,
+    "description": "大久保通りの脇にある短い石段。坂の上下に立つ標柱で由来を読む。"
+  },
+  {
+    "id": 342,
+    "courseId": 51,
+    "spotId": 258,
+    "order": 6,
+    "stayMinutes": 15,
+    "description": "神楽坂通りへ戻って鳥居をくぐる。ガラス張りの拝殿と、高台からの眺めを楽しむ。"
+  },
+  {
+    "id": 343,
+    "courseId": 51,
+    "spotId": 259,
+    "order": 7,
+    "title": "ゴール：神楽坂駅",
+    "description": "赤城神社の参道を戻り、神楽坂駅へ。"
+  },
+  {
+    "id": 344,
+    "courseId": 52,
+    "spotId": 180,
+    "order": 1,
+    "title": "出発：本郷三丁目駅",
+    "description": "春日通りを西へ歩き、本郷の台地の上を進む。"
+  },
+  {
+    "id": 345,
+    "courseId": 52,
+    "spotId": 260,
+    "order": 2,
+    "stayMinutes": 30,
+    "description": "坂を歩く前に、文京の歴史や文人の足跡を予習する。"
+  },
+  {
+    "id": 346,
+    "courseId": 52,
+    "spotId": 261,
+    "order": 3,
+    "stayMinutes": 5,
+    "description": "坂の上から菊坂の谷を見下ろし、石段を下る。"
+  },
+  {
+    "id": 347,
+    "courseId": 52,
+    "spotId": 262,
+    "order": 4,
+    "stayMinutes": 5,
+    "description": "坂下の細い道を西へ進むと、石垣に沿って上る坂が現れる。"
+  },
+  {
+    "id": 348,
+    "courseId": 52,
+    "spotId": 263,
+    "order": 5,
+    "stayMinutes": 10,
+    "description": "菊坂の通りへ出て、土蔵のある質店へ。内部の公開日でなくても外観は見られる。"
+  },
+  {
+    "id": 349,
+    "courseId": 52,
+    "spotId": 264,
+    "order": 6,
+    "stayMinutes": 10,
+    "description": "菊坂を下りきり、白山通りを渡って小石川へ。"
+  },
+  {
+    "id": 350,
+    "courseId": 52,
+    "spotId": 265,
+    "order": 7,
+    "stayMinutes": 5,
+    "description": "善光寺坂を上る。道路の中に残されたムクノキの大きさに驚く。"
+  },
+  {
+    "id": 351,
+    "courseId": 52,
+    "spotId": 266,
+    "order": 8,
+    "stayMinutes": 10,
+    "description": "坂の途中の稲荷へ。木々に囲まれた斜面の境内を歩く。"
+  },
+  {
+    "id": 352,
+    "courseId": 52,
+    "spotId": 267,
+    "order": 9,
+    "stayMinutes": 15,
+    "description": "坂を上りきって傳通院へ。お大の方の墓に参る。"
+  },
+  {
+    "id": 353,
+    "courseId": 52,
+    "spotId": 268,
+    "order": 10,
+    "title": "ゴール：後楽園駅",
+    "description": "台地を下って後楽園駅へ。"
+  },
+  {
+    "id": 354,
+    "courseId": 53,
+    "spotId": 269,
+    "order": 1,
+    "title": "出発：鬼子母神前駅",
+    "description": "都電の停留場から、ケヤキ並木の参道へ。"
+  },
+  {
+    "id": 355,
+    "courseId": 53,
+    "spotId": 270,
+    "order": 2,
+    "stayMinutes": 15,
+    "description": "本殿と大きなイチョウを見て、参道を戻る。"
+  },
+  {
+    "id": 356,
+    "courseId": 53,
+    "spotId": 271,
+    "order": 3,
+    "stayMinutes": 5,
+    "description": "千登世橋の近くの目白通りから坂へ。下る前に、坂の上から足元をのぞき込んでみる。"
+  },
+  {
+    "id": 357,
+    "courseId": 53,
+    "spotId": 272,
+    "order": 4,
+    "stayMinutes": 10,
+    "description": "坂下から東へ回って目白不動に参拝し、門前の宿坂を上る。"
+  },
+  {
+    "id": 358,
+    "courseId": 53,
+    "spotId": 273,
+    "order": 5,
+    "stayMinutes": 10,
+    "description": "目白通りから細い道へ入ると、ふたつの坂の分かれ目に出る。眺めを楽しんだら、左の日無坂の階段を下る。"
+  },
+  {
+    "id": 359,
+    "courseId": 53,
+    "spotId": 274,
+    "order": 6,
+    "stayMinutes": 20,
+    "description": "池のまわりを歩き、斜面の木々を眺めてひと休み。"
+  },
+  {
+    "id": 360,
+    "courseId": 53,
+    "spotId": 275,
+    "order": 7,
+    "stayMinutes": 10,
+    "description": "神田川の駒塚橋のたもとから階段を上る。途中で休みながら、上からの眺めも確かめる。"
+  },
+  {
+    "id": 361,
+    "courseId": 53,
+    "spotId": 129,
+    "order": 8,
+    "stayMinutes": 10,
+    "description": "胸突坂を下りた脇にある芭蕉ゆかりの庵。開いていれば庭も歩ける。"
+  },
+  {
+    "id": 362,
+    "courseId": 53,
+    "spotId": 130,
+    "order": 9,
+    "stayMinutes": 10,
+    "description": "神田川に沿って公園を歩く。春は川沿いの桜が見事。"
+  },
+  {
+    "id": 363,
+    "courseId": 53,
+    "spotId": 276,
+    "order": 10,
+    "title": "ゴール：江戸川橋駅",
+    "description": "公園を抜けて江戸川橋駅へ。"
   }
 ]
